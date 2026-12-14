@@ -1,0 +1,34 @@
+{
+  "animal": "snow_fox",
+  "frame_size": [
+    160,
+    160
+  ],
+  "ground_row": 154,
+  "animations": {
+    "idle_left": {
+      "row": 0,
+      "frames": 6,
+      "ms_per_frame": 180,
+      "loop": true
+    },
+    "idle_right": {
+      "row": 1,
+      "frames": 6,
+      "ms_per_frame": 180,
+      "loop": true
+    },
+    "walk_left": {
+      "row": 2,
+      "frames": 5,
+      "ms_per_frame": 160,
+      "loop": true
+    },
+    "walk_right": {
+      "row": 3,
+      "frames": 5,
+      "ms_per_frame": 160,
+      "loop": true
+    }
+  }
+}

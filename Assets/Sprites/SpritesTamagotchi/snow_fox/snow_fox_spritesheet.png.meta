@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 2631efdbd3ac86243bcc93a21fc0b4a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 662211465284944113
+    second: snow_fox_spritesheet_0
+  - first:
+      213: -5895848408222807600
+    second: snow_fox_spritesheet_1
+  - first:
+      213: -7991829240936302808
+    second: snow_fox_spritesheet_2
+  - first:
+      213: 3004840379755538926
+    second: snow_fox_spritesheet_3
+  - first:
+      213: -7097830410300378139
+    second: snow_fox_spritesheet_4
+  - first:
+      213: 7415099720117821966
+    second: snow_fox_spritesheet_5
+  - first:
+      213: -3409515450989908752
+    second: snow_fox_spritesheet_6
+  - first:
+      213: -8723712910481201952
+    second: snow_fox_spritesheet_7
+  - first:
+      213: -8600011787125345465
+    second: snow_fox_spritesheet_8
+  - first:
+      213: -7010113567539981425
+    second: snow_fox_spritesheet_9
+  - first:
+      213: 5347074192833679006
+    second: snow_fox_spritesheet_10
+  - first:
+      213: -8226046435531236303
+    second: snow_fox_spritesheet_11
+  - first:
+      213: -1760980316990783481
+    second: snow_fox_spritesheet_12
+  - first:
+      213: 7636838919916735156
+    second: snow_fox_spritesheet_13
+  - first:
+      213: 6999253849529875704
+    second: snow_fox_spritesheet_14
+  - first:
+      213: 7299781984105564274
+    second: snow_fox_spritesheet_15
+  - first:
+      213: -1355897958634110435
+    second: snow_fox_spritesheet_16
+  - first:
+      213: 7623292118557979797
+    second: snow_fox_spritesheet_17
+  - first:
+      213: -8298889342775763438
+    second: snow_fox_spritesheet_18
+  - first:
+      213: 6591127000394456097
+    second: snow_fox_spritesheet_19
+  - first:
+      213: -998578689163902959
+    second: snow_fox_spritesheet_20
+  - first:
+      213: -906236445668151659
+    second: snow_fox_spritesheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 484
+        width: 123
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f00082b1d5a03900800000000000000
+      internalID: 662211465284944113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 484
+        width: 123
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9c35a3c1dbd2ea0800000000000000
+      internalID: -5895848408222807600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 484
+        width: 123
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827796cd5a1571190800000000000000
+      internalID: -7991829240936302808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 484
+        width: 123
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee92412b76653b920800000000000000
+      internalID: 3004840379755538926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 484
+        width: 123
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3b41609d07f7d90800000000000000
+      internalID: -7097830410300378139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 484
+        width: 123
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02a8b798e9b7e660800000000000000
+      internalID: 7415099720117821966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 324
+        width: 123
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc6a8ff2c7fea0d0800000000000000
+      internalID: -3409515450989908752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 324
+        width: 123
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4674004552fe680800000000000000
+      internalID: -8723712910481201952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 324
+        width: 123
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743b83c28de96a880800000000000000
+      internalID: -8600011787125345465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 324
+        width: 123
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8312abf9d217be90800000000000000
+      internalID: -7010113567539981425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 324
+        width: 123
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e828bf5af943a40800000000000000
+      internalID: 5347074192833679006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 324
+        width: 123
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cda40b95637dd80800000000000000
+      internalID: -8226046435531236303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 165
+        width: 117
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7004f455bbdbf87e0800000000000000
+      internalID: -1760980316990783481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 167
+        width: 118
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bac38439808bf960800000000000000
+      internalID: 7636838919916735156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 170
+        width: 117
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc7302ea48522160800000000000000
+      internalID: 6999253849529875704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 173
+        width: 118
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2788864e9090e4560800000000000000
+      internalID: 7299781984105564274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 167
+        width: 118
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12cfef8df1ee2de0800000000000000
+      internalID: -1355897958634110435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 5
+        width: 117
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594fea9bacf5bc960800000000000000
+      internalID: 7623292118557979797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 7
+        width: 118
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e5395bc1c64dc80800000000000000
+      internalID: -8298889342775763438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 10
+        width: 117
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c5ff7e513687b50800000000000000
+      internalID: 6591127000394456097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 13
+        width: 118
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1104c1019f55422f0800000000000000
+      internalID: -998578689163902959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_fox_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 7
+        width: 118
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eef6d01c66c63f0800000000000000
+      internalID: -906236445668151659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      snow_fox_spritesheet_0: 662211465284944113
+      snow_fox_spritesheet_1: -5895848408222807600
+      snow_fox_spritesheet_10: 5347074192833679006
+      snow_fox_spritesheet_11: -8226046435531236303
+      snow_fox_spritesheet_12: -1760980316990783481
+      snow_fox_spritesheet_13: 7636838919916735156
+      snow_fox_spritesheet_14: 6999253849529875704
+      snow_fox_spritesheet_15: 7299781984105564274
+      snow_fox_spritesheet_16: -1355897958634110435
+      snow_fox_spritesheet_17: 7623292118557979797
+      snow_fox_spritesheet_18: -8298889342775763438
+      snow_fox_spritesheet_19: 6591127000394456097
+      snow_fox_spritesheet_2: -7991829240936302808
+      snow_fox_spritesheet_20: -998578689163902959
+      snow_fox_spritesheet_21: -906236445668151659
+      snow_fox_spritesheet_3: 3004840379755538926
+      snow_fox_spritesheet_4: -7097830410300378139
+      snow_fox_spritesheet_5: 7415099720117821966
+      snow_fox_spritesheet_6: -3409515450989908752
+      snow_fox_spritesheet_7: -8723712910481201952
+      snow_fox_spritesheet_8: -8600011787125345465
+      snow_fox_spritesheet_9: -7010113567539981425
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
