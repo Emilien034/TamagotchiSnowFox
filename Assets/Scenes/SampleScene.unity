@@ -1493,7 +1493,7 @@ GameObject:
   - component: {fileID: 1869135531}
   - component: {fileID: 1869135530}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: GameUI
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
