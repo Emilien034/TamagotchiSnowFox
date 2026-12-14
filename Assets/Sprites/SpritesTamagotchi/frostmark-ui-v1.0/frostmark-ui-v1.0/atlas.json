@@ -1,0 +1,4479 @@
+{
+ "pack": "Frostmark UI + Icons v1.0",
+ "artPixel": 1,
+ "palette": [
+  "#0b0e1c",
+  "#171d31",
+  "#263049",
+  "#3b4864",
+  "#5a6b88",
+  "#8595b0",
+  "#b9c8da",
+  "#eef5fb",
+  "#123257",
+  "#1d5f93",
+  "#3a9bd0",
+  "#7cd3ef",
+  "#c8f1fb",
+  "#0e4446",
+  "#1c8273",
+  "#4fcb9b",
+  "#aef2c6",
+  "#46132a",
+  "#8a2338",
+  "#cf4440",
+  "#f2896a",
+  "#55300f",
+  "#9c5c1b",
+  "#df9d33",
+  "#ffd877",
+  "#33231f",
+  "#5e4234",
+  "#8f6b55",
+  "#c59e80",
+  "#2d1f4f",
+  "#5f43a0",
+  "#a68ae2"
+ ],
+ "light": "top-left",
+ "outline": "palette[0], outer edge",
+ "ui": {
+  "panel_steel": {
+   "file": "ui/panels/panel_steel.png",
+   "group": "panels",
+   "size": [
+    24,
+    24
+   ],
+   "nineSlice": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8
+   },
+   "sheetRect": [
+    0,
+    0,
+    24,
+    24
+   ]
+  },
+  "panel_ice": {
+   "file": "ui/panels/panel_ice.png",
+   "group": "panels",
+   "size": [
+    24,
+    24
+   ],
+   "nineSlice": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8
+   },
+   "sheetRect": [
+    25,
+    0,
+    24,
+    24
+   ]
+  },
+  "panel_rune": {
+   "file": "ui/panels/panel_rune.png",
+   "group": "panels",
+   "size": [
+    24,
+    24
+   ],
+   "nineSlice": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8
+   },
+   "sheetRect": [
+    50,
+    0,
+    24,
+    24
+   ]
+  },
+  "panel_vellum": {
+   "file": "ui/panels/panel_vellum.png",
+   "group": "panels",
+   "size": [
+    24,
+    24
+   ],
+   "nineSlice": {
+    "left": 6,
+    "top": 6,
+    "right": 6,
+    "bottom": 6,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 6,
+    "top": 6,
+    "right": 6,
+    "bottom": 6
+   },
+   "sheetRect": [
+    75,
+    0,
+    24,
+    24
+   ]
+  },
+  "window_steel": {
+   "file": "ui/panels/window_steel.png",
+   "group": "panels",
+   "size": [
+    24,
+    36
+   ],
+   "nineSlice": {
+    "left": 8,
+    "top": 20,
+    "right": 8,
+    "bottom": 8,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 8,
+    "top": 20,
+    "right": 8,
+    "bottom": 8
+   },
+   "titleBar": {
+    "x": 8,
+    "y": 8,
+    "h": 11
+   },
+   "sheetRect": [
+    100,
+    0,
+    24,
+    36
+   ]
+  },
+  "window_ice": {
+   "file": "ui/panels/window_ice.png",
+   "group": "panels",
+   "size": [
+    24,
+    36
+   ],
+   "nineSlice": {
+    "left": 8,
+    "top": 20,
+    "right": 8,
+    "bottom": 8,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 8,
+    "top": 20,
+    "right": 8,
+    "bottom": 8
+   },
+   "titleBar": {
+    "x": 8,
+    "y": 8,
+    "h": 11
+   },
+   "sheetRect": [
+    125,
+    0,
+    24,
+    36
+   ]
+  },
+  "window_rune": {
+   "file": "ui/panels/window_rune.png",
+   "group": "panels",
+   "size": [
+    24,
+    36
+   ],
+   "nineSlice": {
+    "left": 8,
+    "top": 20,
+    "right": 8,
+    "bottom": 8,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 8,
+    "top": 20,
+    "right": 8,
+    "bottom": 8
+   },
+   "titleBar": {
+    "x": 8,
+    "y": 8,
+    "h": 11
+   },
+   "sheetRect": [
+    150,
+    0,
+    24,
+    36
+   ]
+  },
+  "window_vellum": {
+   "file": "ui/panels/window_vellum.png",
+   "group": "panels",
+   "size": [
+    24,
+    36
+   ],
+   "nineSlice": {
+    "left": 6,
+    "top": 18,
+    "right": 6,
+    "bottom": 6,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 6,
+    "top": 18,
+    "right": 6,
+    "bottom": 6
+   },
+   "titleBar": {
+    "x": 6,
+    "y": 6,
+    "h": 11
+   },
+   "sheetRect": [
+    175,
+    0,
+    24,
+    36
+   ]
+  },
+  "icicles": {
+   "file": "ui/decor/icicles.png",
+   "group": "decor",
+   "size": [
+    16,
+    8
+   ],
+   "tile": "horizontal",
+   "anchor": "bottom edge of a panel, overlapping its outline",
+   "nineSlice": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0,
+    "edges": "tile",
+    "center": "tile"
+   },
+   "sheetRect": [
+    200,
+    0,
+    16,
+    8
+   ]
+  },
+  "snowcap": {
+   "file": "ui/decor/snowcap.png",
+   "group": "decor",
+   "size": [
+    16,
+    6
+   ],
+   "tile": "horizontal",
+   "anchor": "top edge of a panel, sitting on its outline",
+   "sheetRect": [
+    217,
+    0,
+    16,
+    6
+   ]
+  },
+  "button_a_steel_normal": {
+   "file": "ui/buttons/button_a_steel_normal.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    234,
+    0,
+    16,
+    14
+   ]
+  },
+  "button_a_steel_hover": {
+   "file": "ui/buttons/button_a_steel_hover.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    0,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_steel_pressed": {
+   "file": "ui/buttons/button_a_steel_pressed.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 1,
+   "textY": 4,
+   "sheetRect": [
+    17,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_steel_disabled": {
+   "file": "ui/buttons/button_a_steel_disabled.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    34,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_ice_normal": {
+   "file": "ui/buttons/button_a_ice_normal.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    51,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_ice_hover": {
+   "file": "ui/buttons/button_a_ice_hover.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    68,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_ice_pressed": {
+   "file": "ui/buttons/button_a_ice_pressed.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 1,
+   "textY": 4,
+   "sheetRect": [
+    85,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_ice_disabled": {
+   "file": "ui/buttons/button_a_ice_disabled.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    102,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_brass_normal": {
+   "file": "ui/buttons/button_a_brass_normal.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    119,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_brass_hover": {
+   "file": "ui/buttons/button_a_brass_hover.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    136,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_brass_pressed": {
+   "file": "ui/buttons/button_a_brass_pressed.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 1,
+   "textY": 4,
+   "sheetRect": [
+    153,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_a_brass_disabled": {
+   "file": "ui/buttons/button_a_brass_disabled.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    170,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_b_steel_normal": {
+   "file": "ui/buttons/button_b_steel_normal.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    187,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_b_steel_hover": {
+   "file": "ui/buttons/button_b_steel_hover.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    204,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_b_steel_pressed": {
+   "file": "ui/buttons/button_b_steel_pressed.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 1,
+   "textY": 4,
+   "sheetRect": [
+    221,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_b_steel_disabled": {
+   "file": "ui/buttons/button_b_steel_disabled.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    238,
+    37,
+    16,
+    14
+   ]
+  },
+  "button_b_ice_normal": {
+   "file": "ui/buttons/button_b_ice_normal.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    0,
+    52,
+    16,
+    14
+   ]
+  },
+  "button_b_ice_hover": {
+   "file": "ui/buttons/button_b_ice_hover.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    17,
+    52,
+    16,
+    14
+   ]
+  },
+  "button_b_ice_pressed": {
+   "file": "ui/buttons/button_b_ice_pressed.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 1,
+   "textY": 4,
+   "sheetRect": [
+    34,
+    52,
+    16,
+    14
+   ]
+  },
+  "button_b_ice_disabled": {
+   "file": "ui/buttons/button_b_ice_disabled.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    51,
+    52,
+    16,
+    14
+   ]
+  },
+  "button_b_brass_normal": {
+   "file": "ui/buttons/button_b_brass_normal.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    68,
+    52,
+    16,
+    14
+   ]
+  },
+  "button_b_brass_hover": {
+   "file": "ui/buttons/button_b_brass_hover.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    85,
+    52,
+    16,
+    14
+   ]
+  },
+  "button_b_brass_pressed": {
+   "file": "ui/buttons/button_b_brass_pressed.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 1,
+   "textY": 4,
+   "sheetRect": [
+    102,
+    52,
+    16,
+    14
+   ]
+  },
+  "button_b_brass_disabled": {
+   "file": "ui/buttons/button_b_brass_disabled.png",
+   "group": "buttons",
+   "size": [
+    16,
+    14
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 5,
+    "right": 4,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 2,
+    "y": 1,
+    "w": 12,
+    "h": 10
+   },
+   "contentOffsetY": 0,
+   "textY": 3,
+   "sheetRect": [
+    119,
+    52,
+    16,
+    14
+   ]
+  },
+  "tab_steel_active": {
+   "file": "ui/tabs/tab_steel_active.png",
+   "group": "tabs",
+   "size": [
+    16,
+    12
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "joinsPanelBelow": true,
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 9
+   },
+   "sheetRect": [
+    136,
+    52,
+    16,
+    12
+   ]
+  },
+  "tab_steel_inactive": {
+   "file": "ui/tabs/tab_steel_inactive.png",
+   "group": "tabs",
+   "size": [
+    16,
+    12
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "joinsPanelBelow": false,
+   "content": {
+    "x": 2,
+    "y": 3,
+    "w": 12,
+    "h": 7
+   },
+   "sheetRect": [
+    153,
+    52,
+    16,
+    12
+   ]
+  },
+  "tab_ice_active": {
+   "file": "ui/tabs/tab_ice_active.png",
+   "group": "tabs",
+   "size": [
+    16,
+    12
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "joinsPanelBelow": true,
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 9
+   },
+   "sheetRect": [
+    170,
+    52,
+    16,
+    12
+   ]
+  },
+  "tab_ice_inactive": {
+   "file": "ui/tabs/tab_ice_inactive.png",
+   "group": "tabs",
+   "size": [
+    16,
+    12
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "joinsPanelBelow": false,
+   "content": {
+    "x": 2,
+    "y": 3,
+    "w": 12,
+    "h": 7
+   },
+   "sheetRect": [
+    187,
+    52,
+    16,
+    12
+   ]
+  },
+  "tab_vellum_active": {
+   "file": "ui/tabs/tab_vellum_active.png",
+   "group": "tabs",
+   "size": [
+    16,
+    12
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "joinsPanelBelow": true,
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 12,
+    "h": 9
+   },
+   "sheetRect": [
+    204,
+    52,
+    16,
+    12
+   ]
+  },
+  "tab_vellum_inactive": {
+   "file": "ui/tabs/tab_vellum_inactive.png",
+   "group": "tabs",
+   "size": [
+    16,
+    12
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "joinsPanelBelow": false,
+   "content": {
+    "x": 2,
+    "y": 3,
+    "w": 12,
+    "h": 7
+   },
+   "sheetRect": [
+    221,
+    52,
+    16,
+    12
+   ]
+  },
+  "bar_frame": {
+   "file": "ui/bars/bar_frame.png",
+   "group": "bars",
+   "size": [
+    8,
+    8
+   ],
+   "nineSlice": {
+    "left": 2,
+    "top": 3,
+    "right": 2,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "fillArea": {
+    "x": 2,
+    "y": 2,
+    "h": 4
+   },
+   "sheetRect": [
+    238,
+    52,
+    8,
+    8
+   ]
+  },
+  "bar_fill_hp": {
+   "file": "ui/bars/bar_fill_hp.png",
+   "group": "bars",
+   "size": [
+    4,
+    4
+   ],
+   "tile": "horizontal",
+   "fits": "bar_frame fillArea",
+   "sheetRect": [
+    247,
+    52,
+    4,
+    4
+   ]
+  },
+  "bar_fill_mp": {
+   "file": "ui/bars/bar_fill_mp.png",
+   "group": "bars",
+   "size": [
+    4,
+    4
+   ],
+   "tile": "horizontal",
+   "fits": "bar_frame fillArea",
+   "sheetRect": [
+    252,
+    52,
+    4,
+    4
+   ]
+  },
+  "bar_fill_xp": {
+   "file": "ui/bars/bar_fill_xp.png",
+   "group": "bars",
+   "size": [
+    4,
+    4
+   ],
+   "tile": "horizontal",
+   "fits": "bar_frame fillArea",
+   "sheetRect": [
+    0,
+    67,
+    4,
+    4
+   ]
+  },
+  "bar_fill_warmth": {
+   "file": "ui/bars/bar_fill_warmth.png",
+   "group": "bars",
+   "size": [
+    4,
+    4
+   ],
+   "tile": "horizontal",
+   "fits": "bar_frame fillArea",
+   "sheetRect": [
+    5,
+    67,
+    4,
+    4
+   ]
+  },
+  "bar_icon_hp": {
+   "file": "ui/bars/bar_icon_hp.png",
+   "group": "bars",
+   "size": [
+    9,
+    9
+   ],
+   "sheetRect": [
+    10,
+    67,
+    9,
+    9
+   ]
+  },
+  "bar_icon_mp": {
+   "file": "ui/bars/bar_icon_mp.png",
+   "group": "bars",
+   "size": [
+    9,
+    9
+   ],
+   "sheetRect": [
+    20,
+    67,
+    9,
+    9
+   ]
+  },
+  "bar_icon_xp": {
+   "file": "ui/bars/bar_icon_xp.png",
+   "group": "bars",
+   "size": [
+    9,
+    9
+   ],
+   "sheetRect": [
+    30,
+    67,
+    9,
+    9
+   ]
+  },
+  "bar_icon_warmth": {
+   "file": "ui/bars/bar_icon_warmth.png",
+   "group": "bars",
+   "size": [
+    9,
+    9
+   ],
+   "sheetRect": [
+    40,
+    67,
+    9,
+    9
+   ]
+  },
+  "slot_normal": {
+   "file": "ui/slots/slot_normal.png",
+   "group": "slots",
+   "size": [
+    20,
+    20
+   ],
+   "nineSlice": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "iconAt": {
+    "x": 2,
+    "y": 2
+   },
+   "sheetRect": [
+    50,
+    67,
+    20,
+    20
+   ]
+  },
+  "slot_hover": {
+   "file": "ui/slots/slot_hover.png",
+   "group": "slots",
+   "size": [
+    20,
+    20
+   ],
+   "nineSlice": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "iconAt": {
+    "x": 2,
+    "y": 2
+   },
+   "sheetRect": [
+    71,
+    67,
+    20,
+    20
+   ]
+  },
+  "slot_selected": {
+   "file": "ui/slots/slot_selected.png",
+   "group": "slots",
+   "size": [
+    20,
+    20
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 4,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "iconAt": {
+    "x": 2,
+    "y": 2
+   },
+   "sheetRect": [
+    92,
+    67,
+    20,
+    20
+   ]
+  },
+  "slot_frozen": {
+   "file": "ui/slots/slot_frozen.png",
+   "group": "slots",
+   "size": [
+    20,
+    20
+   ],
+   "iconAt": {
+    "x": 2,
+    "y": 2
+   },
+   "fixedSize": true,
+   "sheetRect": [
+    113,
+    67,
+    20,
+    20
+   ]
+  },
+  "slot_rare": {
+   "file": "ui/slots/slot_rare.png",
+   "group": "slots",
+   "size": [
+    20,
+    20
+   ],
+   "nineSlice": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "iconAt": {
+    "x": 2,
+    "y": 2
+   },
+   "sheetRect": [
+    134,
+    67,
+    20,
+    20
+   ]
+  },
+  "slot_epic": {
+   "file": "ui/slots/slot_epic.png",
+   "group": "slots",
+   "size": [
+    20,
+    20
+   ],
+   "nineSlice": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "iconAt": {
+    "x": 2,
+    "y": 2
+   },
+   "sheetRect": [
+    155,
+    67,
+    20,
+    20
+   ]
+  },
+  "slot_legendary": {
+   "file": "ui/slots/slot_legendary.png",
+   "group": "slots",
+   "size": [
+    20,
+    20
+   ],
+   "nineSlice": {
+    "left": 2,
+    "top": 2,
+    "right": 2,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "iconAt": {
+    "x": 2,
+    "y": 2
+   },
+   "sheetRect": [
+    176,
+    67,
+    20,
+    20
+   ]
+  },
+  "scroll_track": {
+   "file": "ui/scrollbar/scroll_track.png",
+   "group": "scrollbar",
+   "size": [
+    8,
+    12
+   ],
+   "nineSlice": {
+    "left": 2,
+    "top": 3,
+    "right": 2,
+    "bottom": 3,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "sheetRect": [
+    197,
+    67,
+    8,
+    12
+   ]
+  },
+  "scroll_thumb": {
+   "file": "ui/scrollbar/scroll_thumb.png",
+   "group": "scrollbar",
+   "size": [
+    8,
+    12
+   ],
+   "nineSlice": {
+    "left": 2,
+    "top": 3,
+    "right": 2,
+    "bottom": 3,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "sheetRect": [
+    206,
+    67,
+    8,
+    12
+   ]
+  },
+  "scroll_up": {
+   "file": "ui/scrollbar/scroll_up.png",
+   "group": "scrollbar",
+   "size": [
+    8,
+    8
+   ],
+   "sheetRect": [
+    215,
+    67,
+    8,
+    8
+   ]
+  },
+  "scroll_down": {
+   "file": "ui/scrollbar/scroll_down.png",
+   "group": "scrollbar",
+   "size": [
+    8,
+    8
+   ],
+   "sheetRect": [
+    224,
+    67,
+    8,
+    8
+   ]
+  },
+  "slider_track": {
+   "file": "ui/slider/slider_track.png",
+   "group": "slider",
+   "size": [
+    12,
+    6
+   ],
+   "nineSlice": {
+    "left": 3,
+    "top": 2,
+    "right": 3,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "sheetRect": [
+    233,
+    67,
+    12,
+    6
+   ]
+  },
+  "slider_track_fill": {
+   "file": "ui/slider/slider_track_fill.png",
+   "group": "slider",
+   "size": [
+    12,
+    6
+   ],
+   "nineSlice": {
+    "left": 3,
+    "top": 2,
+    "right": 3,
+    "bottom": 2,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "sheetRect": [
+    0,
+    88,
+    12,
+    6
+   ]
+  },
+  "slider_knob_normal": {
+   "file": "ui/slider/slider_knob_normal.png",
+   "group": "slider",
+   "size": [
+    9,
+    12
+   ],
+   "pivot": {
+    "x": 4,
+    "y": 10
+   },
+   "sheetRect": [
+    13,
+    88,
+    9,
+    12
+   ]
+  },
+  "slider_knob_hover": {
+   "file": "ui/slider/slider_knob_hover.png",
+   "group": "slider",
+   "size": [
+    9,
+    12
+   ],
+   "pivot": {
+    "x": 4,
+    "y": 10
+   },
+   "sheetRect": [
+    23,
+    88,
+    9,
+    12
+   ]
+  },
+  "slider_knob_pressed": {
+   "file": "ui/slider/slider_knob_pressed.png",
+   "group": "slider",
+   "size": [
+    9,
+    12
+   ],
+   "pivot": {
+    "x": 4,
+    "y": 10
+   },
+   "sheetRect": [
+    33,
+    88,
+    9,
+    12
+   ]
+  },
+  "checkbox_unchecked": {
+   "file": "ui/toggles/checkbox_unchecked.png",
+   "group": "toggles",
+   "size": [
+    10,
+    10
+   ],
+   "sheetRect": [
+    43,
+    88,
+    10,
+    10
+   ]
+  },
+  "checkbox_unchecked_hover": {
+   "file": "ui/toggles/checkbox_unchecked_hover.png",
+   "group": "toggles",
+   "size": [
+    10,
+    10
+   ],
+   "sheetRect": [
+    54,
+    88,
+    10,
+    10
+   ]
+  },
+  "checkbox_checked": {
+   "file": "ui/toggles/checkbox_checked.png",
+   "group": "toggles",
+   "size": [
+    10,
+    10
+   ],
+   "sheetRect": [
+    65,
+    88,
+    10,
+    10
+   ]
+  },
+  "checkbox_checked_hover": {
+   "file": "ui/toggles/checkbox_checked_hover.png",
+   "group": "toggles",
+   "size": [
+    10,
+    10
+   ],
+   "sheetRect": [
+    76,
+    88,
+    10,
+    10
+   ]
+  },
+  "checkbox_disabled": {
+   "file": "ui/toggles/checkbox_disabled.png",
+   "group": "toggles",
+   "size": [
+    10,
+    10
+   ],
+   "sheetRect": [
+    87,
+    88,
+    10,
+    10
+   ]
+  },
+  "radio_off": {
+   "file": "ui/toggles/radio_off.png",
+   "group": "toggles",
+   "size": [
+    10,
+    10
+   ],
+   "sheetRect": [
+    98,
+    88,
+    10,
+    10
+   ]
+  },
+  "radio_on": {
+   "file": "ui/toggles/radio_on.png",
+   "group": "toggles",
+   "size": [
+    10,
+    10
+   ],
+   "sheetRect": [
+    109,
+    88,
+    10,
+    10
+   ]
+  },
+  "toggle_off": {
+   "file": "ui/toggles/toggle_off.png",
+   "group": "toggles",
+   "size": [
+    18,
+    10
+   ],
+   "sheetRect": [
+    120,
+    88,
+    18,
+    10
+   ]
+  },
+  "toggle_on": {
+   "file": "ui/toggles/toggle_on.png",
+   "group": "toggles",
+   "size": [
+    18,
+    10
+   ],
+   "sheetRect": [
+    139,
+    88,
+    18,
+    10
+   ]
+  },
+  "cursor_pointer": {
+   "file": "ui/cursors/cursor_pointer.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 1,
+    "y": 1
+   },
+   "sheetRect": [
+    158,
+    88,
+    16,
+    16
+   ]
+  },
+  "cursor_hand_point": {
+   "file": "ui/cursors/cursor_hand_point.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 5,
+    "y": 1
+   },
+   "sheetRect": [
+    175,
+    88,
+    16,
+    16
+   ]
+  },
+  "cursor_hand_grab": {
+   "file": "ui/cursors/cursor_hand_grab.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 7,
+    "y": 6
+   },
+   "sheetRect": [
+    192,
+    88,
+    16,
+    16
+   ]
+  },
+  "cursor_attack": {
+   "file": "ui/cursors/cursor_attack.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 1,
+    "y": 1
+   },
+   "sheetRect": [
+    209,
+    88,
+    16,
+    16
+   ]
+  },
+  "cursor_target": {
+   "file": "ui/cursors/cursor_target.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 7,
+    "y": 7
+   },
+   "sheetRect": [
+    226,
+    88,
+    16,
+    16
+   ]
+  },
+  "cursor_inspect": {
+   "file": "ui/cursors/cursor_inspect.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 5,
+    "y": 5
+   },
+   "sheetRect": [
+    0,
+    105,
+    16,
+    16
+   ]
+  },
+  "cursor_forbidden": {
+   "file": "ui/cursors/cursor_forbidden.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 7,
+    "y": 7
+   },
+   "sheetRect": [
+    17,
+    105,
+    16,
+    16
+   ]
+  },
+  "cursor_text": {
+   "file": "ui/cursors/cursor_text.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 7,
+    "y": 7
+   },
+   "sheetRect": [
+    34,
+    105,
+    16,
+    16
+   ]
+  },
+  "cursor_wait_0": {
+   "file": "ui/cursors/cursor_wait_0.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 8,
+    "y": 8
+   },
+   "animation": "cursor_wait",
+   "frame": 0,
+   "sheetRect": [
+    51,
+    105,
+    16,
+    16
+   ]
+  },
+  "cursor_wait_1": {
+   "file": "ui/cursors/cursor_wait_1.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 8,
+    "y": 8
+   },
+   "animation": "cursor_wait",
+   "frame": 1,
+   "sheetRect": [
+    68,
+    105,
+    16,
+    16
+   ]
+  },
+  "cursor_wait_2": {
+   "file": "ui/cursors/cursor_wait_2.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 8,
+    "y": 8
+   },
+   "animation": "cursor_wait",
+   "frame": 2,
+   "sheetRect": [
+    85,
+    105,
+    16,
+    16
+   ]
+  },
+  "cursor_wait_3": {
+   "file": "ui/cursors/cursor_wait_3.png",
+   "group": "cursors",
+   "size": [
+    16,
+    16
+   ],
+   "hotspot": {
+    "x": 8,
+    "y": 8
+   },
+   "animation": "cursor_wait",
+   "frame": 3,
+   "sheetRect": [
+    102,
+    105,
+    16,
+    16
+   ]
+  },
+  "dialogue_box": {
+   "file": "ui/dialogue/dialogue_box.png",
+   "group": "dialogue",
+   "size": [
+    16,
+    16
+   ],
+   "nineSlice": {
+    "left": 6,
+    "top": 6,
+    "right": 6,
+    "bottom": 6,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 6,
+    "top": 6,
+    "right": 6,
+    "bottom": 6
+   },
+   "sheetRect": [
+    119,
+    105,
+    16,
+    16
+   ]
+  },
+  "name_plate": {
+   "file": "ui/dialogue/name_plate.png",
+   "group": "dialogue",
+   "size": [
+    16,
+    12
+   ],
+   "nineSlice": {
+    "left": 4,
+    "top": 4,
+    "right": 4,
+    "bottom": 4,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "content": {
+    "x": 3,
+    "y": 3,
+    "w": 10,
+    "h": 6
+   },
+   "sheetRect": [
+    136,
+    105,
+    16,
+    12
+   ]
+  },
+  "portrait_frame": {
+   "file": "ui/dialogue/portrait_frame.png",
+   "group": "dialogue",
+   "size": [
+    48,
+    48
+   ],
+   "nineSlice": {
+    "left": 5,
+    "top": 5,
+    "right": 5,
+    "bottom": 5,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "opening": {
+    "x": 5,
+    "y": 5,
+    "w": 38,
+    "h": 38
+   },
+   "portraitAt": {
+    "x": 4,
+    "y": 4,
+    "note": "draw a 40x40 portrait here, then the frame over it"
+   },
+   "sheetRect": [
+    153,
+    105,
+    48,
+    48
+   ]
+  },
+  "portrait_jarl": {
+   "file": "ui/dialogue/portrait_jarl.png",
+   "group": "dialogue",
+   "size": [
+    40,
+    40
+   ],
+   "note": "sample portrait for portrait_frame",
+   "sheetRect": [
+    202,
+    105,
+    40,
+    40
+   ]
+  },
+  "choice_arrow": {
+   "file": "ui/dialogue/choice_arrow.png",
+   "group": "dialogue",
+   "size": [
+    6,
+    9
+   ],
+   "sheetRect": [
+    243,
+    105,
+    6,
+    9
+   ]
+  },
+  "dialogue_next_0": {
+   "file": "ui/dialogue/dialogue_next_0.png",
+   "group": "dialogue",
+   "size": [
+    9,
+    9
+   ],
+   "animation": "dialogue_next",
+   "frame": 0,
+   "sheetRect": [
+    0,
+    154,
+    9,
+    9
+   ]
+  },
+  "dialogue_next_1": {
+   "file": "ui/dialogue/dialogue_next_1.png",
+   "group": "dialogue",
+   "size": [
+    9,
+    9
+   ],
+   "animation": "dialogue_next",
+   "frame": 1,
+   "sheetRect": [
+    10,
+    154,
+    9,
+    9
+   ]
+  },
+  "dialogue_next_2": {
+   "file": "ui/dialogue/dialogue_next_2.png",
+   "group": "dialogue",
+   "size": [
+    9,
+    9
+   ],
+   "animation": "dialogue_next",
+   "frame": 2,
+   "sheetRect": [
+    20,
+    154,
+    9,
+    9
+   ]
+  },
+  "dialogue_next_3": {
+   "file": "ui/dialogue/dialogue_next_3.png",
+   "group": "dialogue",
+   "size": [
+    9,
+    9
+   ],
+   "animation": "dialogue_next",
+   "frame": 3,
+   "sheetRect": [
+    30,
+    154,
+    9,
+    9
+   ]
+  },
+  "minimap_frame": {
+   "file": "ui/minimap/minimap_frame.png",
+   "group": "minimap",
+   "size": [
+    24,
+    24
+   ],
+   "nineSlice": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8,
+    "edges": "stretch",
+    "center": "stretch"
+   },
+   "contentInset": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8
+   },
+   "sheetRect": [
+    40,
+    154,
+    24,
+    24
+   ]
+  },
+  "map_tile_snow": {
+   "file": "ui/minimap/map_tile_snow.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    65,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_tile_snow_drift": {
+   "file": "ui/minimap/map_tile_snow_drift.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    70,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_tile_snow_tracks": {
+   "file": "ui/minimap/map_tile_snow_tracks.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    75,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_tile_ice": {
+   "file": "ui/minimap/map_tile_ice.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    80,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_tile_water": {
+   "file": "ui/minimap/map_tile_water.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    85,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_tile_pine": {
+   "file": "ui/minimap/map_tile_pine.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    90,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_tile_rock": {
+   "file": "ui/minimap/map_tile_rock.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    95,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_tile_path": {
+   "file": "ui/minimap/map_tile_path.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    100,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_tile_wall": {
+   "file": "ui/minimap/map_tile_wall.png",
+   "group": "minimap",
+   "size": [
+    4,
+    4
+   ],
+   "tile": 4,
+   "sheetRect": [
+    105,
+    154,
+    4,
+    4
+   ]
+  },
+  "map_marker_player": {
+   "file": "ui/minimap/map_marker_player.png",
+   "group": "minimap",
+   "size": [
+    7,
+    7
+   ],
+   "hotspot": {
+    "x": 3,
+    "y": 1
+   },
+   "sheetRect": [
+    110,
+    154,
+    7,
+    7
+   ]
+  },
+  "map_marker_enemy": {
+   "file": "ui/minimap/map_marker_enemy.png",
+   "group": "minimap",
+   "size": [
+    5,
+    5
+   ],
+   "hotspot": {
+    "x": 2,
+    "y": 2
+   },
+   "sheetRect": [
+    118,
+    154,
+    5,
+    5
+   ]
+  },
+  "map_marker_quest": {
+   "file": "ui/minimap/map_marker_quest.png",
+   "group": "minimap",
+   "size": [
+    7,
+    7
+   ],
+   "hotspot": {
+    "x": 1,
+    "y": 4
+   },
+   "sheetRect": [
+    124,
+    154,
+    7,
+    7
+   ]
+  },
+  "map_marker_chest": {
+   "file": "ui/minimap/map_marker_chest.png",
+   "group": "minimap",
+   "size": [
+    7,
+    7
+   ],
+   "hotspot": {
+    "x": 3,
+    "y": 3
+   },
+   "sheetRect": [
+    132,
+    154,
+    7,
+    7
+   ]
+  },
+  "map_marker_north": {
+   "file": "ui/minimap/map_marker_north.png",
+   "group": "minimap",
+   "size": [
+    7,
+    7
+   ],
+   "hotspot": {
+    "x": 4,
+    "y": 4
+   },
+   "sheetRect": [
+    140,
+    154,
+    7,
+    7
+   ]
+  }
+ },
+ "iconSets": {
+  "A": {
+   "label": "1px ink outline, top-left light, 3-step shading",
+   "primary": true,
+   "sheet": "sheets/icons-A.png",
+   "icons": {
+    "weapons/frost_sword": {
+     "file": "icons/A/weapons/frost_sword.png",
+     "category": "weapons",
+     "sheetRect": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/ice_dagger": {
+     "file": "icons/A/weapons/ice_dagger.png",
+     "category": "weapons",
+     "sheetRect": [
+      16,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/bearded_axe": {
+     "file": "icons/A/weapons/bearded_axe.png",
+     "category": "weapons",
+     "sheetRect": [
+      32,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/war_hammer": {
+     "file": "icons/A/weapons/war_hammer.png",
+     "category": "weapons",
+     "sheetRect": [
+      48,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/ice_spear": {
+     "file": "icons/A/weapons/ice_spear.png",
+     "category": "weapons",
+     "sheetRect": [
+      64,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/yew_longbow": {
+     "file": "icons/A/weapons/yew_longbow.png",
+     "category": "weapons",
+     "sheetRect": [
+      80,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/crossbow": {
+     "file": "icons/A/weapons/crossbow.png",
+     "category": "weapons",
+     "sheetRect": [
+      96,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/frost_staff": {
+     "file": "icons/A/weapons/frost_staff.png",
+     "category": "weapons",
+     "sheetRect": [
+      112,
+      0,
+      16,
+      16
+     ]
+    },
+    "armour/horned_helm": {
+     "file": "icons/A/armour/horned_helm.png",
+     "category": "armour",
+     "sheetRect": [
+      0,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/fur_hood": {
+     "file": "icons/A/armour/fur_hood.png",
+     "category": "armour",
+     "sheetRect": [
+      16,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/chainmail": {
+     "file": "icons/A/armour/chainmail.png",
+     "category": "armour",
+     "sheetRect": [
+      32,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/steel_cuirass": {
+     "file": "icons/A/armour/steel_cuirass.png",
+     "category": "armour",
+     "sheetRect": [
+      48,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/fur_cloak": {
+     "file": "icons/A/armour/fur_cloak.png",
+     "category": "armour",
+     "sheetRect": [
+      64,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/round_shield": {
+     "file": "icons/A/armour/round_shield.png",
+     "category": "armour",
+     "sheetRect": [
+      80,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/gauntlets": {
+     "file": "icons/A/armour/gauntlets.png",
+     "category": "armour",
+     "sheetRect": [
+      96,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/fur_boots": {
+     "file": "icons/A/armour/fur_boots.png",
+     "category": "armour",
+     "sheetRect": [
+      112,
+      16,
+      16,
+      16
+     ]
+    },
+    "potions/health_potion": {
+     "file": "icons/A/potions/health_potion.png",
+     "category": "potions",
+     "sheetRect": [
+      0,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/mana_potion": {
+     "file": "icons/A/potions/mana_potion.png",
+     "category": "potions",
+     "sheetRect": [
+      16,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/warmth_tonic": {
+     "file": "icons/A/potions/warmth_tonic.png",
+     "category": "potions",
+     "sheetRect": [
+      32,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/stamina_vial": {
+     "file": "icons/A/potions/stamina_vial.png",
+     "category": "potions",
+     "sheetRect": [
+      48,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/antidote": {
+     "file": "icons/A/potions/antidote.png",
+     "category": "potions",
+     "sheetRect": [
+      64,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/frost_elixir": {
+     "file": "icons/A/potions/frost_elixir.png",
+     "category": "potions",
+     "sheetRect": [
+      80,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/large_elixir": {
+     "file": "icons/A/potions/large_elixir.png",
+     "category": "potions",
+     "sheetRect": [
+      96,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/empty_flask": {
+     "file": "icons/A/potions/empty_flask.png",
+     "category": "potions",
+     "sheetRect": [
+      112,
+      32,
+      16,
+      16
+     ]
+    },
+    "food/frozen_fish": {
+     "file": "icons/A/food/frozen_fish.png",
+     "category": "food",
+     "sheetRect": [
+      0,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/smoked_ham": {
+     "file": "icons/A/food/smoked_ham.png",
+     "category": "food",
+     "sheetRect": [
+      16,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/rye_bread": {
+     "file": "icons/A/food/rye_bread.png",
+     "category": "food",
+     "sheetRect": [
+      32,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/cheese_wheel": {
+     "file": "icons/A/food/cheese_wheel.png",
+     "category": "food",
+     "sheetRect": [
+      48,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/winterberries": {
+     "file": "icons/A/food/winterberries.png",
+     "category": "food",
+     "sheetRect": [
+      64,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/mead_horn": {
+     "file": "icons/A/food/mead_horn.png",
+     "category": "food",
+     "sheetRect": [
+      80,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/stew_bowl": {
+     "file": "icons/A/food/stew_bowl.png",
+     "category": "food",
+     "sheetRect": [
+      96,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/honey_jar": {
+     "file": "icons/A/food/honey_jar.png",
+     "category": "food",
+     "sheetRect": [
+      112,
+      48,
+      16,
+      16
+     ]
+    },
+    "keys/iron_key": {
+     "file": "icons/A/keys/iron_key.png",
+     "category": "keys",
+     "sheetRect": [
+      0,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/ice_key": {
+     "file": "icons/A/keys/ice_key.png",
+     "category": "keys",
+     "sheetRect": [
+      16,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/brass_key": {
+     "file": "icons/A/keys/brass_key.png",
+     "category": "keys",
+     "sheetRect": [
+      32,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/rune_key": {
+     "file": "icons/A/keys/rune_key.png",
+     "category": "keys",
+     "sheetRect": [
+      48,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/skeleton_key": {
+     "file": "icons/A/keys/skeleton_key.png",
+     "category": "keys",
+     "sheetRect": [
+      64,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/padlock": {
+     "file": "icons/A/keys/padlock.png",
+     "category": "keys",
+     "sheetRect": [
+      80,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/key_ring": {
+     "file": "icons/A/keys/key_ring.png",
+     "category": "keys",
+     "sheetRect": [
+      96,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/frozen_lock": {
+     "file": "icons/A/keys/frozen_lock.png",
+     "category": "keys",
+     "sheetRect": [
+      112,
+      64,
+      16,
+      16
+     ]
+    },
+    "crystals/ice_shard": {
+     "file": "icons/A/crystals/ice_shard.png",
+     "category": "crystals",
+     "sheetRect": [
+      0,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/crystal_cluster": {
+     "file": "icons/A/crystals/crystal_cluster.png",
+     "category": "crystals",
+     "sheetRect": [
+      16,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/sapphire": {
+     "file": "icons/A/crystals/sapphire.png",
+     "category": "crystals",
+     "sheetRect": [
+      32,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/aurora_gem": {
+     "file": "icons/A/crystals/aurora_gem.png",
+     "category": "crystals",
+     "sheetRect": [
+      48,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/ruby": {
+     "file": "icons/A/crystals/ruby.png",
+     "category": "crystals",
+     "sheetRect": [
+      64,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/amethyst": {
+     "file": "icons/A/crystals/amethyst.png",
+     "category": "crystals",
+     "sheetRect": [
+      80,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/diamond": {
+     "file": "icons/A/crystals/diamond.png",
+     "category": "crystals",
+     "sheetRect": [
+      96,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/soul_gem": {
+     "file": "icons/A/crystals/soul_gem.png",
+     "category": "crystals",
+     "sheetRect": [
+      112,
+      80,
+      16,
+      16
+     ]
+    },
+    "runes/ice_rune": {
+     "file": "icons/A/runes/ice_rune.png",
+     "category": "runes",
+     "sheetRect": [
+      0,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/fire_rune": {
+     "file": "icons/A/runes/fire_rune.png",
+     "category": "runes",
+     "sheetRect": [
+      16,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/storm_rune": {
+     "file": "icons/A/runes/storm_rune.png",
+     "category": "runes",
+     "sheetRect": [
+      32,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/life_rune": {
+     "file": "icons/A/runes/life_rune.png",
+     "category": "runes",
+     "sheetRect": [
+      48,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/scroll": {
+     "file": "icons/A/runes/scroll.png",
+     "category": "runes",
+     "sheetRect": [
+      64,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/map": {
+     "file": "icons/A/runes/map.png",
+     "category": "runes",
+     "sheetRect": [
+      80,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/tome": {
+     "file": "icons/A/runes/tome.png",
+     "category": "runes",
+     "sheetRect": [
+      96,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/sealed_letter": {
+     "file": "icons/A/runes/sealed_letter.png",
+     "category": "runes",
+     "sheetRect": [
+      112,
+      96,
+      16,
+      16
+     ]
+    },
+    "tools/ice_pick": {
+     "file": "icons/A/tools/ice_pick.png",
+     "category": "tools",
+     "sheetRect": [
+      0,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/shovel": {
+     "file": "icons/A/tools/shovel.png",
+     "category": "tools",
+     "sheetRect": [
+      16,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/lantern": {
+     "file": "icons/A/tools/lantern.png",
+     "category": "tools",
+     "sheetRect": [
+      32,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/torch": {
+     "file": "icons/A/tools/torch.png",
+     "category": "tools",
+     "sheetRect": [
+      48,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/rope": {
+     "file": "icons/A/tools/rope.png",
+     "category": "tools",
+     "sheetRect": [
+      64,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/ice_fishing_rod": {
+     "file": "icons/A/tools/ice_fishing_rod.png",
+     "category": "tools",
+     "sheetRect": [
+      80,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/flint_and_steel": {
+     "file": "icons/A/tools/flint_and_steel.png",
+     "category": "tools",
+     "sheetRect": [
+      96,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/snowshoes": {
+     "file": "icons/A/tools/snowshoes.png",
+     "category": "tools",
+     "sheetRect": [
+      112,
+      112,
+      16,
+      16
+     ]
+    },
+    "magic/ice_bolt": {
+     "file": "icons/A/magic/ice_bolt.png",
+     "category": "magic",
+     "sheetRect": [
+      0,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/frost_nova": {
+     "file": "icons/A/magic/frost_nova.png",
+     "category": "magic",
+     "sheetRect": [
+      16,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/blizzard": {
+     "file": "icons/A/magic/blizzard.png",
+     "category": "magic",
+     "sheetRect": [
+      32,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/ice_wall": {
+     "file": "icons/A/magic/ice_wall.png",
+     "category": "magic",
+     "sheetRect": [
+      48,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/chain_lightning": {
+     "file": "icons/A/magic/chain_lightning.png",
+     "category": "magic",
+     "sheetRect": [
+      64,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/heal": {
+     "file": "icons/A/magic/heal.png",
+     "category": "magic",
+     "sheetRect": [
+      80,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/fireball": {
+     "file": "icons/A/magic/fireball.png",
+     "category": "magic",
+     "sheetRect": [
+      96,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/spirit_wolf": {
+     "file": "icons/A/magic/spirit_wolf.png",
+     "category": "magic",
+     "sheetRect": [
+      112,
+      128,
+      16,
+      16
+     ]
+    },
+    "status/frozen": {
+     "file": "icons/A/status/frozen.png",
+     "category": "status",
+     "sheetRect": [
+      0,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/chilled": {
+     "file": "icons/A/status/chilled.png",
+     "category": "status",
+     "sheetRect": [
+      16,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/burning": {
+     "file": "icons/A/status/burning.png",
+     "category": "status",
+     "sheetRect": [
+      32,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/bleeding": {
+     "file": "icons/A/status/bleeding.png",
+     "category": "status",
+     "sheetRect": [
+      48,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/poisoned": {
+     "file": "icons/A/status/poisoned.png",
+     "category": "status",
+     "sheetRect": [
+      64,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/stunned": {
+     "file": "icons/A/status/stunned.png",
+     "category": "status",
+     "sheetRect": [
+      80,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/shielded": {
+     "file": "icons/A/status/shielded.png",
+     "category": "status",
+     "sheetRect": [
+      96,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/regen": {
+     "file": "icons/A/status/regen.png",
+     "category": "status",
+     "sheetRect": [
+      112,
+      144,
+      16,
+      16
+     ]
+    },
+    "materials/iron_ore": {
+     "file": "icons/A/materials/iron_ore.png",
+     "category": "materials",
+     "sheetRect": [
+      0,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/steel_ingot": {
+     "file": "icons/A/materials/steel_ingot.png",
+     "category": "materials",
+     "sheetRect": [
+      16,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/silver_coin": {
+     "file": "icons/A/materials/silver_coin.png",
+     "category": "materials",
+     "sheetRect": [
+      32,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/gold_coin": {
+     "file": "icons/A/materials/gold_coin.png",
+     "category": "materials",
+     "sheetRect": [
+      48,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/pine_log": {
+     "file": "icons/A/materials/pine_log.png",
+     "category": "materials",
+     "sheetRect": [
+      64,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/coal_lump": {
+     "file": "icons/A/materials/coal_lump.png",
+     "category": "materials",
+     "sheetRect": [
+      80,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/wool_cloth": {
+     "file": "icons/A/materials/wool_cloth.png",
+     "category": "materials",
+     "sheetRect": [
+      96,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/frost_lichen": {
+     "file": "icons/A/materials/frost_lichen.png",
+     "category": "materials",
+     "sheetRect": [
+      112,
+      160,
+      16,
+      16
+     ]
+    },
+    "trophies/wolf_pelt": {
+     "file": "icons/A/trophies/wolf_pelt.png",
+     "category": "trophies",
+     "sheetRect": [
+      0,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/bear_claw": {
+     "file": "icons/A/trophies/bear_claw.png",
+     "category": "trophies",
+     "sheetRect": [
+      16,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/antler": {
+     "file": "icons/A/trophies/antler.png",
+     "category": "trophies",
+     "sheetRect": [
+      32,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/mammoth_tusk": {
+     "file": "icons/A/trophies/mammoth_tusk.png",
+     "category": "trophies",
+     "sheetRect": [
+      48,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/fang_necklace": {
+     "file": "icons/A/trophies/fang_necklace.png",
+     "category": "trophies",
+     "sheetRect": [
+      64,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/owl_feather": {
+     "file": "icons/A/trophies/owl_feather.png",
+     "category": "trophies",
+     "sheetRect": [
+      80,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/ram_horn": {
+     "file": "icons/A/trophies/ram_horn.png",
+     "category": "trophies",
+     "sheetRect": [
+      96,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/yeti_skull": {
+     "file": "icons/A/trophies/yeti_skull.png",
+     "category": "trophies",
+     "sheetRect": [
+      112,
+      176,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  "B": {
+   "label": "heavy 8-way outline, top-left light, 4-step with glint",
+   "primary": false,
+   "sheet": "sheets/icons-B.png",
+   "icons": {
+    "weapons/frost_sword": {
+     "file": "icons/B/weapons/frost_sword.png",
+     "category": "weapons",
+     "sheetRect": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/ice_dagger": {
+     "file": "icons/B/weapons/ice_dagger.png",
+     "category": "weapons",
+     "sheetRect": [
+      16,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/bearded_axe": {
+     "file": "icons/B/weapons/bearded_axe.png",
+     "category": "weapons",
+     "sheetRect": [
+      32,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/war_hammer": {
+     "file": "icons/B/weapons/war_hammer.png",
+     "category": "weapons",
+     "sheetRect": [
+      48,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/ice_spear": {
+     "file": "icons/B/weapons/ice_spear.png",
+     "category": "weapons",
+     "sheetRect": [
+      64,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/yew_longbow": {
+     "file": "icons/B/weapons/yew_longbow.png",
+     "category": "weapons",
+     "sheetRect": [
+      80,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/crossbow": {
+     "file": "icons/B/weapons/crossbow.png",
+     "category": "weapons",
+     "sheetRect": [
+      96,
+      0,
+      16,
+      16
+     ]
+    },
+    "weapons/frost_staff": {
+     "file": "icons/B/weapons/frost_staff.png",
+     "category": "weapons",
+     "sheetRect": [
+      112,
+      0,
+      16,
+      16
+     ]
+    },
+    "armour/horned_helm": {
+     "file": "icons/B/armour/horned_helm.png",
+     "category": "armour",
+     "sheetRect": [
+      0,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/fur_hood": {
+     "file": "icons/B/armour/fur_hood.png",
+     "category": "armour",
+     "sheetRect": [
+      16,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/chainmail": {
+     "file": "icons/B/armour/chainmail.png",
+     "category": "armour",
+     "sheetRect": [
+      32,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/steel_cuirass": {
+     "file": "icons/B/armour/steel_cuirass.png",
+     "category": "armour",
+     "sheetRect": [
+      48,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/fur_cloak": {
+     "file": "icons/B/armour/fur_cloak.png",
+     "category": "armour",
+     "sheetRect": [
+      64,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/round_shield": {
+     "file": "icons/B/armour/round_shield.png",
+     "category": "armour",
+     "sheetRect": [
+      80,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/gauntlets": {
+     "file": "icons/B/armour/gauntlets.png",
+     "category": "armour",
+     "sheetRect": [
+      96,
+      16,
+      16,
+      16
+     ]
+    },
+    "armour/fur_boots": {
+     "file": "icons/B/armour/fur_boots.png",
+     "category": "armour",
+     "sheetRect": [
+      112,
+      16,
+      16,
+      16
+     ]
+    },
+    "potions/health_potion": {
+     "file": "icons/B/potions/health_potion.png",
+     "category": "potions",
+     "sheetRect": [
+      0,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/mana_potion": {
+     "file": "icons/B/potions/mana_potion.png",
+     "category": "potions",
+     "sheetRect": [
+      16,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/warmth_tonic": {
+     "file": "icons/B/potions/warmth_tonic.png",
+     "category": "potions",
+     "sheetRect": [
+      32,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/stamina_vial": {
+     "file": "icons/B/potions/stamina_vial.png",
+     "category": "potions",
+     "sheetRect": [
+      48,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/antidote": {
+     "file": "icons/B/potions/antidote.png",
+     "category": "potions",
+     "sheetRect": [
+      64,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/frost_elixir": {
+     "file": "icons/B/potions/frost_elixir.png",
+     "category": "potions",
+     "sheetRect": [
+      80,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/large_elixir": {
+     "file": "icons/B/potions/large_elixir.png",
+     "category": "potions",
+     "sheetRect": [
+      96,
+      32,
+      16,
+      16
+     ]
+    },
+    "potions/empty_flask": {
+     "file": "icons/B/potions/empty_flask.png",
+     "category": "potions",
+     "sheetRect": [
+      112,
+      32,
+      16,
+      16
+     ]
+    },
+    "food/frozen_fish": {
+     "file": "icons/B/food/frozen_fish.png",
+     "category": "food",
+     "sheetRect": [
+      0,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/smoked_ham": {
+     "file": "icons/B/food/smoked_ham.png",
+     "category": "food",
+     "sheetRect": [
+      16,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/rye_bread": {
+     "file": "icons/B/food/rye_bread.png",
+     "category": "food",
+     "sheetRect": [
+      32,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/cheese_wheel": {
+     "file": "icons/B/food/cheese_wheel.png",
+     "category": "food",
+     "sheetRect": [
+      48,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/winterberries": {
+     "file": "icons/B/food/winterberries.png",
+     "category": "food",
+     "sheetRect": [
+      64,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/mead_horn": {
+     "file": "icons/B/food/mead_horn.png",
+     "category": "food",
+     "sheetRect": [
+      80,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/stew_bowl": {
+     "file": "icons/B/food/stew_bowl.png",
+     "category": "food",
+     "sheetRect": [
+      96,
+      48,
+      16,
+      16
+     ]
+    },
+    "food/honey_jar": {
+     "file": "icons/B/food/honey_jar.png",
+     "category": "food",
+     "sheetRect": [
+      112,
+      48,
+      16,
+      16
+     ]
+    },
+    "keys/iron_key": {
+     "file": "icons/B/keys/iron_key.png",
+     "category": "keys",
+     "sheetRect": [
+      0,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/ice_key": {
+     "file": "icons/B/keys/ice_key.png",
+     "category": "keys",
+     "sheetRect": [
+      16,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/brass_key": {
+     "file": "icons/B/keys/brass_key.png",
+     "category": "keys",
+     "sheetRect": [
+      32,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/rune_key": {
+     "file": "icons/B/keys/rune_key.png",
+     "category": "keys",
+     "sheetRect": [
+      48,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/skeleton_key": {
+     "file": "icons/B/keys/skeleton_key.png",
+     "category": "keys",
+     "sheetRect": [
+      64,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/padlock": {
+     "file": "icons/B/keys/padlock.png",
+     "category": "keys",
+     "sheetRect": [
+      80,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/key_ring": {
+     "file": "icons/B/keys/key_ring.png",
+     "category": "keys",
+     "sheetRect": [
+      96,
+      64,
+      16,
+      16
+     ]
+    },
+    "keys/frozen_lock": {
+     "file": "icons/B/keys/frozen_lock.png",
+     "category": "keys",
+     "sheetRect": [
+      112,
+      64,
+      16,
+      16
+     ]
+    },
+    "crystals/ice_shard": {
+     "file": "icons/B/crystals/ice_shard.png",
+     "category": "crystals",
+     "sheetRect": [
+      0,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/crystal_cluster": {
+     "file": "icons/B/crystals/crystal_cluster.png",
+     "category": "crystals",
+     "sheetRect": [
+      16,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/sapphire": {
+     "file": "icons/B/crystals/sapphire.png",
+     "category": "crystals",
+     "sheetRect": [
+      32,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/aurora_gem": {
+     "file": "icons/B/crystals/aurora_gem.png",
+     "category": "crystals",
+     "sheetRect": [
+      48,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/ruby": {
+     "file": "icons/B/crystals/ruby.png",
+     "category": "crystals",
+     "sheetRect": [
+      64,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/amethyst": {
+     "file": "icons/B/crystals/amethyst.png",
+     "category": "crystals",
+     "sheetRect": [
+      80,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/diamond": {
+     "file": "icons/B/crystals/diamond.png",
+     "category": "crystals",
+     "sheetRect": [
+      96,
+      80,
+      16,
+      16
+     ]
+    },
+    "crystals/soul_gem": {
+     "file": "icons/B/crystals/soul_gem.png",
+     "category": "crystals",
+     "sheetRect": [
+      112,
+      80,
+      16,
+      16
+     ]
+    },
+    "runes/ice_rune": {
+     "file": "icons/B/runes/ice_rune.png",
+     "category": "runes",
+     "sheetRect": [
+      0,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/fire_rune": {
+     "file": "icons/B/runes/fire_rune.png",
+     "category": "runes",
+     "sheetRect": [
+      16,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/storm_rune": {
+     "file": "icons/B/runes/storm_rune.png",
+     "category": "runes",
+     "sheetRect": [
+      32,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/life_rune": {
+     "file": "icons/B/runes/life_rune.png",
+     "category": "runes",
+     "sheetRect": [
+      48,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/scroll": {
+     "file": "icons/B/runes/scroll.png",
+     "category": "runes",
+     "sheetRect": [
+      64,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/map": {
+     "file": "icons/B/runes/map.png",
+     "category": "runes",
+     "sheetRect": [
+      80,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/tome": {
+     "file": "icons/B/runes/tome.png",
+     "category": "runes",
+     "sheetRect": [
+      96,
+      96,
+      16,
+      16
+     ]
+    },
+    "runes/sealed_letter": {
+     "file": "icons/B/runes/sealed_letter.png",
+     "category": "runes",
+     "sheetRect": [
+      112,
+      96,
+      16,
+      16
+     ]
+    },
+    "tools/ice_pick": {
+     "file": "icons/B/tools/ice_pick.png",
+     "category": "tools",
+     "sheetRect": [
+      0,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/shovel": {
+     "file": "icons/B/tools/shovel.png",
+     "category": "tools",
+     "sheetRect": [
+      16,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/lantern": {
+     "file": "icons/B/tools/lantern.png",
+     "category": "tools",
+     "sheetRect": [
+      32,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/torch": {
+     "file": "icons/B/tools/torch.png",
+     "category": "tools",
+     "sheetRect": [
+      48,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/rope": {
+     "file": "icons/B/tools/rope.png",
+     "category": "tools",
+     "sheetRect": [
+      64,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/ice_fishing_rod": {
+     "file": "icons/B/tools/ice_fishing_rod.png",
+     "category": "tools",
+     "sheetRect": [
+      80,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/flint_and_steel": {
+     "file": "icons/B/tools/flint_and_steel.png",
+     "category": "tools",
+     "sheetRect": [
+      96,
+      112,
+      16,
+      16
+     ]
+    },
+    "tools/snowshoes": {
+     "file": "icons/B/tools/snowshoes.png",
+     "category": "tools",
+     "sheetRect": [
+      112,
+      112,
+      16,
+      16
+     ]
+    },
+    "magic/ice_bolt": {
+     "file": "icons/B/magic/ice_bolt.png",
+     "category": "magic",
+     "sheetRect": [
+      0,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/frost_nova": {
+     "file": "icons/B/magic/frost_nova.png",
+     "category": "magic",
+     "sheetRect": [
+      16,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/blizzard": {
+     "file": "icons/B/magic/blizzard.png",
+     "category": "magic",
+     "sheetRect": [
+      32,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/ice_wall": {
+     "file": "icons/B/magic/ice_wall.png",
+     "category": "magic",
+     "sheetRect": [
+      48,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/chain_lightning": {
+     "file": "icons/B/magic/chain_lightning.png",
+     "category": "magic",
+     "sheetRect": [
+      64,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/heal": {
+     "file": "icons/B/magic/heal.png",
+     "category": "magic",
+     "sheetRect": [
+      80,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/fireball": {
+     "file": "icons/B/magic/fireball.png",
+     "category": "magic",
+     "sheetRect": [
+      96,
+      128,
+      16,
+      16
+     ]
+    },
+    "magic/spirit_wolf": {
+     "file": "icons/B/magic/spirit_wolf.png",
+     "category": "magic",
+     "sheetRect": [
+      112,
+      128,
+      16,
+      16
+     ]
+    },
+    "status/frozen": {
+     "file": "icons/B/status/frozen.png",
+     "category": "status",
+     "sheetRect": [
+      0,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/chilled": {
+     "file": "icons/B/status/chilled.png",
+     "category": "status",
+     "sheetRect": [
+      16,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/burning": {
+     "file": "icons/B/status/burning.png",
+     "category": "status",
+     "sheetRect": [
+      32,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/bleeding": {
+     "file": "icons/B/status/bleeding.png",
+     "category": "status",
+     "sheetRect": [
+      48,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/poisoned": {
+     "file": "icons/B/status/poisoned.png",
+     "category": "status",
+     "sheetRect": [
+      64,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/stunned": {
+     "file": "icons/B/status/stunned.png",
+     "category": "status",
+     "sheetRect": [
+      80,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/shielded": {
+     "file": "icons/B/status/shielded.png",
+     "category": "status",
+     "sheetRect": [
+      96,
+      144,
+      16,
+      16
+     ]
+    },
+    "status/regen": {
+     "file": "icons/B/status/regen.png",
+     "category": "status",
+     "sheetRect": [
+      112,
+      144,
+      16,
+      16
+     ]
+    },
+    "materials/iron_ore": {
+     "file": "icons/B/materials/iron_ore.png",
+     "category": "materials",
+     "sheetRect": [
+      0,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/steel_ingot": {
+     "file": "icons/B/materials/steel_ingot.png",
+     "category": "materials",
+     "sheetRect": [
+      16,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/silver_coin": {
+     "file": "icons/B/materials/silver_coin.png",
+     "category": "materials",
+     "sheetRect": [
+      32,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/gold_coin": {
+     "file": "icons/B/materials/gold_coin.png",
+     "category": "materials",
+     "sheetRect": [
+      48,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/pine_log": {
+     "file": "icons/B/materials/pine_log.png",
+     "category": "materials",
+     "sheetRect": [
+      64,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/coal_lump": {
+     "file": "icons/B/materials/coal_lump.png",
+     "category": "materials",
+     "sheetRect": [
+      80,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/wool_cloth": {
+     "file": "icons/B/materials/wool_cloth.png",
+     "category": "materials",
+     "sheetRect": [
+      96,
+      160,
+      16,
+      16
+     ]
+    },
+    "materials/frost_lichen": {
+     "file": "icons/B/materials/frost_lichen.png",
+     "category": "materials",
+     "sheetRect": [
+      112,
+      160,
+      16,
+      16
+     ]
+    },
+    "trophies/wolf_pelt": {
+     "file": "icons/B/trophies/wolf_pelt.png",
+     "category": "trophies",
+     "sheetRect": [
+      0,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/bear_claw": {
+     "file": "icons/B/trophies/bear_claw.png",
+     "category": "trophies",
+     "sheetRect": [
+      16,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/antler": {
+     "file": "icons/B/trophies/antler.png",
+     "category": "trophies",
+     "sheetRect": [
+      32,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/mammoth_tusk": {
+     "file": "icons/B/trophies/mammoth_tusk.png",
+     "category": "trophies",
+     "sheetRect": [
+      48,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/fang_necklace": {
+     "file": "icons/B/trophies/fang_necklace.png",
+     "category": "trophies",
+     "sheetRect": [
+      64,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/owl_feather": {
+     "file": "icons/B/trophies/owl_feather.png",
+     "category": "trophies",
+     "sheetRect": [
+      80,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/ram_horn": {
+     "file": "icons/B/trophies/ram_horn.png",
+     "category": "trophies",
+     "sheetRect": [
+      96,
+      176,
+      16,
+      16
+     ]
+    },
+    "trophies/yeti_skull": {
+     "file": "icons/B/trophies/yeti_skull.png",
+     "category": "trophies",
+     "sheetRect": [
+      112,
+      176,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  "frozen": {
+   "label": "style A icons iced over, for slot_frozen; same layout as icons-A.png",
+   "sheet": "sheets/icons-frozen.png",
+   "sameRectsAs": "A"
+  }
+ },
+ "animations": {
+  "cursor_wait": {
+   "frames": [
+    "cursor_wait_0",
+    "cursor_wait_1",
+    "cursor_wait_2",
+    "cursor_wait_3"
+   ],
+   "durationsMs": [
+    240,
+    120,
+    240,
+    120
+   ],
+   "loop": true
+  },
+  "dialogue_next": {
+   "frames": [
+    "dialogue_next_0",
+    "dialogue_next_1",
+    "dialogue_next_2",
+    "dialogue_next_3"
+   ],
+   "durationsMs": [
+    240,
+    100,
+    180,
+    100
+   ],
+   "loop": true
+  }
+ },
+ "font": {
+  "png": "font/hearthmark5x7.png",
+  "fnt": "font/hearthmark5x7.fnt",
+  "ttf": "font/hearthmark5x7.ttf",
+  "ttfPixelSize": 10,
+  "lineHeight": 10,
+  "base": 7,
+  "glyphs": 191
+ }
+}

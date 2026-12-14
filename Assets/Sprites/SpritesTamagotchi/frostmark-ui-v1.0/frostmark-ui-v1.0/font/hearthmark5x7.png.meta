@@ -1,0 +1,3757 @@
+fileFormatVersion: 2
+guid: c6a67fac17c756f4b91e0ea5d8c9001f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4310155776081406274
+    second: hearthmark5x7_0
+  - first:
+      213: 4090177631469225226
+    second: hearthmark5x7_1
+  - first:
+      213: 8747774318749960320
+    second: hearthmark5x7_2
+  - first:
+      213: -875191200419437325
+    second: hearthmark5x7_3
+  - first:
+      213: 4326722005421896690
+    second: hearthmark5x7_4
+  - first:
+      213: -3012992626376133524
+    second: hearthmark5x7_5
+  - first:
+      213: 3347685306337617955
+    second: hearthmark5x7_6
+  - first:
+      213: -1283412733124102625
+    second: hearthmark5x7_7
+  - first:
+      213: 4122286991758501324
+    second: hearthmark5x7_8
+  - first:
+      213: 1934914743169255741
+    second: hearthmark5x7_9
+  - first:
+      213: 8995205649824795184
+    second: hearthmark5x7_10
+  - first:
+      213: 3425505848897373067
+    second: hearthmark5x7_11
+  - first:
+      213: -8310110281328015971
+    second: hearthmark5x7_12
+  - first:
+      213: -3999400306955939026
+    second: hearthmark5x7_13
+  - first:
+      213: 5898027759434539808
+    second: hearthmark5x7_14
+  - first:
+      213: -5228402899834002437
+    second: hearthmark5x7_15
+  - first:
+      213: -3299732540304081982
+    second: hearthmark5x7_16
+  - first:
+      213: 1177027460475042048
+    second: hearthmark5x7_17
+  - first:
+      213: -7970125362952827896
+    second: hearthmark5x7_18
+  - first:
+      213: -5813054946342303845
+    second: hearthmark5x7_19
+  - first:
+      213: -590889051684093195
+    second: hearthmark5x7_20
+  - first:
+      213: -2217585600808254677
+    second: hearthmark5x7_21
+  - first:
+      213: 2933418887586832166
+    second: hearthmark5x7_22
+  - first:
+      213: 7428418586588431983
+    second: hearthmark5x7_23
+  - first:
+      213: 8942253680972364164
+    second: hearthmark5x7_24
+  - first:
+      213: -6989413703943605359
+    second: hearthmark5x7_25
+  - first:
+      213: 6244491634761218563
+    second: hearthmark5x7_26
+  - first:
+      213: -4394079164806954045
+    second: hearthmark5x7_27
+  - first:
+      213: -1893574997283520483
+    second: hearthmark5x7_28
+  - first:
+      213: 224209549233657085
+    second: hearthmark5x7_29
+  - first:
+      213: 2436341692912679425
+    second: hearthmark5x7_30
+  - first:
+      213: -768724548773595819
+    second: hearthmark5x7_31
+  - first:
+      213: 8872866913855294528
+    second: hearthmark5x7_32
+  - first:
+      213: -8020464657442471121
+    second: hearthmark5x7_33
+  - first:
+      213: -7460751134269062112
+    second: hearthmark5x7_34
+  - first:
+      213: 1879858777075624778
+    second: hearthmark5x7_35
+  - first:
+      213: 3933575056844785018
+    second: hearthmark5x7_36
+  - first:
+      213: -2925920309989213644
+    second: hearthmark5x7_37
+  - first:
+      213: 5584376761194805043
+    second: hearthmark5x7_38
+  - first:
+      213: 9112660343471351503
+    second: hearthmark5x7_39
+  - first:
+      213: -6223480555697868200
+    second: hearthmark5x7_40
+  - first:
+      213: 8218196083868332865
+    second: hearthmark5x7_41
+  - first:
+      213: 4140090295924381379
+    second: hearthmark5x7_42
+  - first:
+      213: 3640007290244188377
+    second: hearthmark5x7_43
+  - first:
+      213: 8280939846819279853
+    second: hearthmark5x7_44
+  - first:
+      213: -312365766534293600
+    second: hearthmark5x7_45
+  - first:
+      213: -960944139645938572
+    second: hearthmark5x7_46
+  - first:
+      213: 3317030669650358435
+    second: hearthmark5x7_47
+  - first:
+      213: 1826988808210322686
+    second: hearthmark5x7_48
+  - first:
+      213: 5977110948664429356
+    second: hearthmark5x7_49
+  - first:
+      213: -1709667490898547107
+    second: hearthmark5x7_50
+  - first:
+      213: 7311350414956285720
+    second: hearthmark5x7_51
+  - first:
+      213: -3004826867040716143
+    second: hearthmark5x7_52
+  - first:
+      213: -3861236791323547868
+    second: hearthmark5x7_53
+  - first:
+      213: 6319555642245456360
+    second: hearthmark5x7_54
+  - first:
+      213: -8864800293840486591
+    second: hearthmark5x7_55
+  - first:
+      213: -2221249670574229481
+    second: hearthmark5x7_56
+  - first:
+      213: -6632039503382394203
+    second: hearthmark5x7_57
+  - first:
+      213: 4497976447858998694
+    second: hearthmark5x7_58
+  - first:
+      213: -3888762763472324434
+    second: hearthmark5x7_59
+  - first:
+      213: -4321627565815577901
+    second: hearthmark5x7_60
+  - first:
+      213: 1890517463544228485
+    second: hearthmark5x7_61
+  - first:
+      213: -2717042392685508557
+    second: hearthmark5x7_62
+  - first:
+      213: 1261173582493158124
+    second: hearthmark5x7_63
+  - first:
+      213: 5373056619442647267
+    second: hearthmark5x7_64
+  - first:
+      213: -8143768892550298136
+    second: hearthmark5x7_65
+  - first:
+      213: 1179264436504040256
+    second: hearthmark5x7_66
+  - first:
+      213: 850400841955399770
+    second: hearthmark5x7_67
+  - first:
+      213: 8276494094995441062
+    second: hearthmark5x7_68
+  - first:
+      213: 4731304380933737488
+    second: hearthmark5x7_69
+  - first:
+      213: 5073627391602321269
+    second: hearthmark5x7_70
+  - first:
+      213: -325866328088373726
+    second: hearthmark5x7_71
+  - first:
+      213: -7803793126729214224
+    second: hearthmark5x7_72
+  - first:
+      213: -5578661654722538895
+    second: hearthmark5x7_73
+  - first:
+      213: -4911847578942079838
+    second: hearthmark5x7_74
+  - first:
+      213: -8980128391126962200
+    second: hearthmark5x7_75
+  - first:
+      213: 6241080827460727
+    second: hearthmark5x7_76
+  - first:
+      213: 8888425258360908365
+    second: hearthmark5x7_77
+  - first:
+      213: 1290317619095384898
+    second: hearthmark5x7_78
+  - first:
+      213: 7560080662352398509
+    second: hearthmark5x7_79
+  - first:
+      213: 2784216341944457707
+    second: hearthmark5x7_80
+  - first:
+      213: -652872886931308325
+    second: hearthmark5x7_81
+  - first:
+      213: 6690318524523816339
+    second: hearthmark5x7_82
+  - first:
+      213: 4045313493735689929
+    second: hearthmark5x7_83
+  - first:
+      213: 3406040310833099313
+    second: hearthmark5x7_84
+  - first:
+      213: 6170487584266128968
+    second: hearthmark5x7_85
+  - first:
+      213: 7473552306115178841
+    second: hearthmark5x7_86
+  - first:
+      213: -4855374008442040842
+    second: hearthmark5x7_87
+  - first:
+      213: -8441936154451116095
+    second: hearthmark5x7_88
+  - first:
+      213: 1023177489418537932
+    second: hearthmark5x7_89
+  - first:
+      213: -1328016691549022346
+    second: hearthmark5x7_90
+  - first:
+      213: 9039321798236527898
+    second: hearthmark5x7_91
+  - first:
+      213: -1281963903955957020
+    second: hearthmark5x7_92
+  - first:
+      213: -3634657129989530722
+    second: hearthmark5x7_93
+  - first:
+      213: -1698730244428897885
+    second: hearthmark5x7_94
+  - first:
+      213: -2305520042117680351
+    second: hearthmark5x7_95
+  - first:
+      213: 5027865188577861807
+    second: hearthmark5x7_96
+  - first:
+      213: -4500180612678426675
+    second: hearthmark5x7_97
+  - first:
+      213: -5093842320326839293
+    second: hearthmark5x7_98
+  - first:
+      213: -3912454797988886327
+    second: hearthmark5x7_99
+  - first:
+      213: 2777202217286806182
+    second: hearthmark5x7_100
+  - first:
+      213: 1988518299061344816
+    second: hearthmark5x7_101
+  - first:
+      213: -4638756434693489104
+    second: hearthmark5x7_102
+  - first:
+      213: 2923594378905384686
+    second: hearthmark5x7_103
+  - first:
+      213: -5531252008353795648
+    second: hearthmark5x7_104
+  - first:
+      213: -1192959540062898459
+    second: hearthmark5x7_105
+  - first:
+      213: -3465560887306482510
+    second: hearthmark5x7_106
+  - first:
+      213: -3829609367833157564
+    second: hearthmark5x7_107
+  - first:
+      213: -7543697285076553698
+    second: hearthmark5x7_108
+  - first:
+      213: 7976372059526402097
+    second: hearthmark5x7_109
+  - first:
+      213: -4839639287388433131
+    second: hearthmark5x7_110
+  - first:
+      213: -765014829036041236
+    second: hearthmark5x7_111
+  - first:
+      213: -6471457468799071504
+    second: hearthmark5x7_112
+  - first:
+      213: 3279300062203474327
+    second: hearthmark5x7_113
+  - first:
+      213: 3016372535106217629
+    second: hearthmark5x7_114
+  - first:
+      213: -5081384944456718253
+    second: hearthmark5x7_115
+  - first:
+      213: 2743343420049894506
+    second: hearthmark5x7_116
+  - first:
+      213: 5541301328913636923
+    second: hearthmark5x7_117
+  - first:
+      213: -799710784180870358
+    second: hearthmark5x7_118
+  - first:
+      213: 7421641680286919283
+    second: hearthmark5x7_119
+  - first:
+      213: -3743297156530070329
+    second: hearthmark5x7_120
+  - first:
+      213: -4910881882431901723
+    second: hearthmark5x7_121
+  - first:
+      213: 1521322035235872000
+    second: hearthmark5x7_122
+  - first:
+      213: -2527695283521169655
+    second: hearthmark5x7_123
+  - first:
+      213: -2663317861523176943
+    second: hearthmark5x7_124
+  - first:
+      213: 6478140354278592091
+    second: hearthmark5x7_125
+  - first:
+      213: 7905489146002860550
+    second: hearthmark5x7_126
+  - first:
+      213: 251631317168887272
+    second: hearthmark5x7_127
+  - first:
+      213: -2258646545441531894
+    second: hearthmark5x7_128
+  - first:
+      213: 8950993607543979304
+    second: hearthmark5x7_129
+  - first:
+      213: -2293361479822093548
+    second: hearthmark5x7_130
+  - first:
+      213: -3544960349494363434
+    second: hearthmark5x7_131
+  - first:
+      213: -2935719536279754858
+    second: hearthmark5x7_132
+  - first:
+      213: 585001976805994194
+    second: hearthmark5x7_133
+  - first:
+      213: -6888719581593595647
+    second: hearthmark5x7_134
+  - first:
+      213: -1588457612042802994
+    second: hearthmark5x7_135
+  - first:
+      213: 4217660446838222616
+    second: hearthmark5x7_136
+  - first:
+      213: -3702712042705531042
+    second: hearthmark5x7_137
+  - first:
+      213: 5696058143808533259
+    second: hearthmark5x7_138
+  - first:
+      213: -9214230263843266096
+    second: hearthmark5x7_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hearthmark5x7_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 118
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2492ee797dfb0db30800000000000000
+      internalID: 4310155776081406274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_1
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 128
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05c8f792ea33c830800000000000000
+      internalID: 4090177631469225226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_2
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 128
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088406c2566566970800000000000000
+      internalID: 8747774318749960320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_3
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 128
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4a37c7d32bad3f0800000000000000
+      internalID: -875191200419437325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_4
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 128
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3b90f6dba9b0c30800000000000000
+      internalID: 4326722005421896690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_5
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 118
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64baf97b23bf26d0800000000000000
+      internalID: -3012992626376133524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_6
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 118
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3286c00ac0e557e20800000000000000
+      internalID: 3347685306337617955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 129
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16bce54be6603ee0800000000000000
+      internalID: -1283412733124102625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 129
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5aafd9d2e453930800000000000000
+      internalID: 4122286991758501324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 117
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39054115b23ada10800000000000000
+      internalID: 1934914743169255741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_10
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 118
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ac46f31e365dc70800000000000000
+      internalID: 8995205649824795184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_11
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 128
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b830d83ab67d98f20800000000000000
+      internalID: 3425505848897373067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 118
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d954f1d5abe8cac80800000000000000
+      internalID: -8310110281328015971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 118
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e239d4d4c964f78c0800000000000000
+      internalID: -3999400306955939026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 118
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0232d748ff00ad150800000000000000
+      internalID: 5898027759434539808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_15
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 118
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3a5cc834bf077b0800000000000000
+      internalID: -5228402899834002437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_16
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 118
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbb061ccbef432d0800000000000000
+      internalID: -3299732540304081982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_17
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 118
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009be783d34a55010800000000000000
+      internalID: 1177027460475042048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_18
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 118
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c8dddb53d646190800000000000000
+      internalID: -7970125362952827896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97807f3351e35fa0800000000000000
+      internalID: -5813054946342303845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_20
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2c3b4c98dbcc7f0800000000000000
+      internalID: -590889051684093195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_21
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b238dc435ad8931e0800000000000000
+      internalID: -2217585600808254677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_22
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fd804bfe895b820800000000000000
+      internalID: 2933418887586832166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_23
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f664388d85b071760800000000000000
+      internalID: 7428418586588431983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_24
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48979c14854491c70800000000000000
+      internalID: 8942253680972364164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193b13c844d900f90800000000000000
+      internalID: -6989413703943605359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_26
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a37dc9e04e8a650800000000000000
+      internalID: 6244491634761218563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_27
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c38cbac7481503c0800000000000000
+      internalID: -4394079164806954045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_28
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 98
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10ca53929ba8b5e0800000000000000
+      internalID: -1893574997283520483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_29
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df49259a56d8c1300800000000000000
+      internalID: 224209549233657085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_30
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ab8858cdf9fc120800000000000000
+      internalID: 2436341692912679425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_31
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5553a348811f455f0800000000000000
+      internalID: -768724548773595819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_32
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c49ab9271c22b70800000000000000
+      internalID: 8872866913855294528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_33
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 102
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23019763e591b090800000000000000
+      internalID: -8020464657442471121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_34
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024cc444f56167890800000000000000
+      internalID: -7460751134269062112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 93
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b2e7b0999961a10800000000000000
+      internalID: 1879858777075624778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7502985cadd69630800000000000000
+      internalID: 3933575056844785018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_37
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43afdf1fafa0567d0800000000000000
+      internalID: -2925920309989213644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_38
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 88
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33776f6b311bf7d40800000000000000
+      internalID: 5584376761194805043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_39
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 68
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6266b2d4ca67e70800000000000000
+      internalID: 9112660343471351503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_40
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852f3137861c1a9a0800000000000000
+      internalID: -6223480555697868200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_41
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 88
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1437a71ebc5ec0270800000000000000
+      internalID: 8218196083868332865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_42
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 78
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c65d92603e847930800000000000000
+      internalID: 4140090295924381379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_43
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d846da4857e38230800000000000000
+      internalID: 3640007290244188377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_44
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 88
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de37a089aeecbe270800000000000000
+      internalID: 8280939846819279853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_45
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 78
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a71bb58df04aabf0800000000000000
+      internalID: -312365766534293600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_46
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4741963756a0aa2f0800000000000000
+      internalID: -960944139645938572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_47
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 88
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0f595d1d5780e20800000000000000
+      internalID: 3317030669650358435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_48
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 78
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef49df924a4ca5910800000000000000
+      internalID: 1826988808210322686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_49
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bcd3e5db6f2f250800000000000000
+      internalID: 5977110948664429356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_50
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 88
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e65f8a97a0648e0800000000000000
+      internalID: -1709667490898547107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_51
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 78
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fcfd71772277560800000000000000
+      internalID: 7311350414956285720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_52
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19afc7a72e5bc46d0800000000000000
+      internalID: -3004826867040716143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_53
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 88
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427ad7398912a6ac0800000000000000
+      internalID: -3861236791323547868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_54
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 78
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e12b5acf5293b750800000000000000
+      internalID: 6319555642245456360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_55
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ffbd8b917e9f480800000000000000
+      internalID: -8864800293840486591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_56
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 86
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71838fb71398c21e0800000000000000
+      internalID: -2221249670574229481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_57
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 78
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aac880b53346f3a0800000000000000
+      internalID: -6632039503382394203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_58
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad75be7fb50c6e30800000000000000
+      internalID: 4497976447858998694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_59
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 88
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea83773ced6580ac0800000000000000
+      internalID: -3888762763472324434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_60
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 74
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2c60830ae7604c0800000000000000
+      internalID: -4321627565815577901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_61
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 76
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ae930ed977c3a10800000000000000
+      internalID: 1890517463544228485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_62
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 86
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3388d40e6502b4ad0800000000000000
+      internalID: -2717042392685508557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_63
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 78
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea8c98f0b6908110800000000000000
+      internalID: 1261173582493158124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_64
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 88
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0b0f7178ee09a40800000000000000
+      internalID: 5373056619442647267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_65
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 70
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5c9aaf6558bfe80800000000000000
+      internalID: -8143768892550298136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_66
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 78
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043131ac1c69d5010800000000000000
+      internalID: 1179264436504040256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_67
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 74
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58d1756f0b3dcb00800000000000000
+      internalID: 850400841955399770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_68
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 88
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a542d557830cd270800000000000000
+      internalID: 8276494094995441062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_69
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 68
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c0ec55448f8a140800000000000000
+      internalID: 4731304380933737488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_70
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 88
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577e52f3b35296640800000000000000
+      internalID: 5073627391602321269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_71
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 68
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22618061d4a4a7bf0800000000000000
+      internalID: -325866328088373726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_72
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 58
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f69bac5f7b53b390800000000000000
+      internalID: -7803793126729214224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_73
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 70
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1729b2438cc9492b0800000000000000
+      internalID: -5578661654722538895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_74
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 68
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac7b4aa6ac95dbb0800000000000000
+      internalID: -4911847578942079838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_75
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 61
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef2a799ecc206380800000000000000
+      internalID: -8980128391126962200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_76
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 58
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c3cbdda3c261000800000000000000
+      internalID: 6241080827460727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a2639fda70a5b70800000000000000
+      internalID: 8888425258360908365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_78
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 56
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243bb95c90128e110800000000000000
+      internalID: 1290317619095384898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_79
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 56
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da880d0be4dcae860800000000000000
+      internalID: 7560080662352398509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_80
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 58
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9df67f20683a620800000000000000
+      internalID: 2784216341944457707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_81
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 56
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0c9f2819780f6f0800000000000000
+      internalID: -652872886931308325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_82
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 56
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39525705049c8dc50800000000000000
+      internalID: 6690318524523816339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_83
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 56
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cec5378037d32830800000000000000
+      internalID: 4045313493735689929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_84
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 42
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1323ed1ed9fa44f20800000000000000
+      internalID: 3406040310833099313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 42
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e0427e3c9f1a550800000000000000
+      internalID: 6170487584266128968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_86
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951fb40d93467b760800000000000000
+      internalID: 7473552306115178841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_87
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdc52f601f3e9cb0800000000000000
+      internalID: -4855374008442040842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_88
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cff9697bc738da80800000000000000
+      internalID: -8441936154451116095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_89
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbc7fe618e033e00800000000000000
+      internalID: 1023177489418537932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_90
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6775e6ceadfe19de0800000000000000
+      internalID: -1328016691549022346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_91
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 44
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d555a784f127d70800000000000000
+      internalID: 9039321798236527898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_92
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea05d91f9c853ee0800000000000000
+      internalID: -1281963903955957020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_93
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b12a6f89a1f8dc0800000000000000
+      internalID: -3634657129989530722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_94
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a16a9bc7d5ec68e0800000000000000
+      internalID: -1698730244428897885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_95
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1233803acb52100e0800000000000000
+      internalID: -2305520042117680351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_96
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 42
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa06cbf00c096c540800000000000000
+      internalID: 5027865188577861807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_97
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 19
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfd33463952c81c0800000000000000
+      internalID: -4500180612678426675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_98
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 32
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3043113e5690f49b0800000000000000
+      internalID: -5093842320326839293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_99
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8891e171b24b9c0800000000000000
+      internalID: -3912454797988886327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_100
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaaecec3ba9a8620800000000000000
+      internalID: 2777202217286806182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_101
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a5aec7bd2a89b10800000000000000
+      internalID: 1988518299061344816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_102
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e798e8993df9fb0800000000000000
+      internalID: -4638756434693489104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_103
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6fbf50991b29820800000000000000
+      internalID: 2923594378905384686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_104
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1f7eeaa9b0d33b0800000000000000
+      internalID: -5531252008353795648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_105
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6332f6e91c17fe0800000000000000
+      internalID: -1192959540062898459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_106
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 34
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc0c9cfbbad7efc0800000000000000
+      internalID: -3465560887306482510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_107
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440ebc1f19e7adac0800000000000000
+      internalID: -3829609367833157564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_108
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10fee599476f4790800000000000000
+      internalID: -7543697285076553698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_109
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1301c64a024c1be60800000000000000
+      internalID: 7976372059526402097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_110
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515103aa5b526dcb0800000000000000
+      internalID: -4839639287388433131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_111
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb8663f01f1265f0800000000000000
+      internalID: -765014829036041236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_112
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 20
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0face2928b3c036a0800000000000000
+      internalID: -6471457468799071504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_113
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791fd87380a628d20800000000000000
+      internalID: 3279300062203474327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_114
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 19
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d962049d6de4cd920800000000000000
+      internalID: 3016372535106217629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_115
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 19
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358a3aab05b4b79b0800000000000000
+      internalID: -5081384944456718253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_116
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 19
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6caaf04e40521620800000000000000
+      internalID: 2743343420049894506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_117
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 20
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e1c471338a6ec40800000000000000
+      internalID: 5541301328913636923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_118
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 18
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23a9d1674bd6e4f0800000000000000
+      internalID: -799710784180870358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_119
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 22
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a2cb369c7fef660800000000000000
+      internalID: 7421641680286919283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_120
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 20
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc9b48a1132d0cc0800000000000000
+      internalID: -3743297156530070329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_121
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 19
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efaeb762fa09dbb0800000000000000
+      internalID: -4910881882431901723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_122
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 19
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d553ba452dc1510800000000000000
+      internalID: 1521322035235872000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_123
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 19
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9075a4d2882dbecd0800000000000000
+      internalID: -2527695283521169655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_124
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 19
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11245fb048ef90bd0800000000000000
+      internalID: -2663317861523176943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_125
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e06ed545af6e950800000000000000
+      internalID: 6478140354278592091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_126
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ae4334e70f5bd60800000000000000
+      internalID: 7905489146002860550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_127
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5173a8959fd7300800000000000000
+      internalID: 251631317168887272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_128
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a085bc90feca7a0e0800000000000000
+      internalID: -2258646545441531894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_129
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d737cf241583c70800000000000000
+      internalID: 8950993607543979304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_130
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413d3a582e75c20e0800000000000000
+      internalID: -2293361479822093548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_131
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 8
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da3b891855cdcec0800000000000000
+      internalID: -3544960349494363434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_132
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 8
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697eed7c2aa3247d0800000000000000
+      internalID: -2935719536279754858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_133
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de2c6cc2385e1800800000000000000
+      internalID: 585001976805994194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_134
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10116ddd90a5660a0800000000000000
+      internalID: -6888719581593595647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_135
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec86c65c73aa4f9e0800000000000000
+      internalID: -1588457612042802994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_136
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 8
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fe10d84d3288a30800000000000000
+      internalID: 4217660446838222616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_137
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 5
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fc9f4d3035d9cc0800000000000000
+      internalID: -3702712042705531042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_138
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 6
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03bda9e3b67c0f40800000000000000
+      internalID: 5696058143808533259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hearthmark5x7_139
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 6
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1e7f4e46a702080800000000000000
+      internalID: -9214230263843266096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hearthmark5x7_0: 4310155776081406274
+      hearthmark5x7_1: 4090177631469225226
+      hearthmark5x7_10: 8995205649824795184
+      hearthmark5x7_100: 2777202217286806182
+      hearthmark5x7_101: 1988518299061344816
+      hearthmark5x7_102: -4638756434693489104
+      hearthmark5x7_103: 2923594378905384686
+      hearthmark5x7_104: -5531252008353795648
+      hearthmark5x7_105: -1192959540062898459
+      hearthmark5x7_106: -3465560887306482510
+      hearthmark5x7_107: -3829609367833157564
+      hearthmark5x7_108: -7543697285076553698
+      hearthmark5x7_109: 7976372059526402097
+      hearthmark5x7_11: 3425505848897373067
+      hearthmark5x7_110: -4839639287388433131
+      hearthmark5x7_111: -765014829036041236
+      hearthmark5x7_112: -6471457468799071504
+      hearthmark5x7_113: 3279300062203474327
+      hearthmark5x7_114: 3016372535106217629
+      hearthmark5x7_115: -5081384944456718253
+      hearthmark5x7_116: 2743343420049894506
+      hearthmark5x7_117: 5541301328913636923
+      hearthmark5x7_118: -799710784180870358
+      hearthmark5x7_119: 7421641680286919283
+      hearthmark5x7_12: -8310110281328015971
+      hearthmark5x7_120: -3743297156530070329
+      hearthmark5x7_121: -4910881882431901723
+      hearthmark5x7_122: 1521322035235872000
+      hearthmark5x7_123: -2527695283521169655
+      hearthmark5x7_124: -2663317861523176943
+      hearthmark5x7_125: 6478140354278592091
+      hearthmark5x7_126: 7905489146002860550
+      hearthmark5x7_127: 251631317168887272
+      hearthmark5x7_128: -2258646545441531894
+      hearthmark5x7_129: 8950993607543979304
+      hearthmark5x7_13: -3999400306955939026
+      hearthmark5x7_130: -2293361479822093548
+      hearthmark5x7_131: -3544960349494363434
+      hearthmark5x7_132: -2935719536279754858
+      hearthmark5x7_133: 585001976805994194
+      hearthmark5x7_134: -6888719581593595647
+      hearthmark5x7_135: -1588457612042802994
+      hearthmark5x7_136: 4217660446838222616
+      hearthmark5x7_137: -3702712042705531042
+      hearthmark5x7_138: 5696058143808533259
+      hearthmark5x7_139: -9214230263843266096
+      hearthmark5x7_14: 5898027759434539808
+      hearthmark5x7_15: -5228402899834002437
+      hearthmark5x7_16: -3299732540304081982
+      hearthmark5x7_17: 1177027460475042048
+      hearthmark5x7_18: -7970125362952827896
+      hearthmark5x7_19: -5813054946342303845
+      hearthmark5x7_2: 8747774318749960320
+      hearthmark5x7_20: -590889051684093195
+      hearthmark5x7_21: -2217585600808254677
+      hearthmark5x7_22: 2933418887586832166
+      hearthmark5x7_23: 7428418586588431983
+      hearthmark5x7_24: 8942253680972364164
+      hearthmark5x7_25: -6989413703943605359
+      hearthmark5x7_26: 6244491634761218563
+      hearthmark5x7_27: -4394079164806954045
+      hearthmark5x7_28: -1893574997283520483
+      hearthmark5x7_29: 224209549233657085
+      hearthmark5x7_3: -875191200419437325
+      hearthmark5x7_30: 2436341692912679425
+      hearthmark5x7_31: -768724548773595819
+      hearthmark5x7_32: 8872866913855294528
+      hearthmark5x7_33: -8020464657442471121
+      hearthmark5x7_34: -7460751134269062112
+      hearthmark5x7_35: 1879858777075624778
+      hearthmark5x7_36: 3933575056844785018
+      hearthmark5x7_37: -2925920309989213644
+      hearthmark5x7_38: 5584376761194805043
+      hearthmark5x7_39: 9112660343471351503
+      hearthmark5x7_4: 4326722005421896690
+      hearthmark5x7_40: -6223480555697868200
+      hearthmark5x7_41: 8218196083868332865
+      hearthmark5x7_42: 4140090295924381379
+      hearthmark5x7_43: 3640007290244188377
+      hearthmark5x7_44: 8280939846819279853
+      hearthmark5x7_45: -312365766534293600
+      hearthmark5x7_46: -960944139645938572
+      hearthmark5x7_47: 3317030669650358435
+      hearthmark5x7_48: 1826988808210322686
+      hearthmark5x7_49: 5977110948664429356
+      hearthmark5x7_5: -3012992626376133524
+      hearthmark5x7_50: -1709667490898547107
+      hearthmark5x7_51: 7311350414956285720
+      hearthmark5x7_52: -3004826867040716143
+      hearthmark5x7_53: -3861236791323547868
+      hearthmark5x7_54: 6319555642245456360
+      hearthmark5x7_55: -8864800293840486591
+      hearthmark5x7_56: -2221249670574229481
+      hearthmark5x7_57: -6632039503382394203
+      hearthmark5x7_58: 4497976447858998694
+      hearthmark5x7_59: -3888762763472324434
+      hearthmark5x7_6: 3347685306337617955
+      hearthmark5x7_60: -4321627565815577901
+      hearthmark5x7_61: 1890517463544228485
+      hearthmark5x7_62: -2717042392685508557
+      hearthmark5x7_63: 1261173582493158124
+      hearthmark5x7_64: 5373056619442647267
+      hearthmark5x7_65: -8143768892550298136
+      hearthmark5x7_66: 1179264436504040256
+      hearthmark5x7_67: 850400841955399770
+      hearthmark5x7_68: 8276494094995441062
+      hearthmark5x7_69: 4731304380933737488
+      hearthmark5x7_7: -1283412733124102625
+      hearthmark5x7_70: 5073627391602321269
+      hearthmark5x7_71: -325866328088373726
+      hearthmark5x7_72: -7803793126729214224
+      hearthmark5x7_73: -5578661654722538895
+      hearthmark5x7_74: -4911847578942079838
+      hearthmark5x7_75: -8980128391126962200
+      hearthmark5x7_76: 6241080827460727
+      hearthmark5x7_77: 8888425258360908365
+      hearthmark5x7_78: 1290317619095384898
+      hearthmark5x7_79: 7560080662352398509
+      hearthmark5x7_8: 4122286991758501324
+      hearthmark5x7_80: 2784216341944457707
+      hearthmark5x7_81: -652872886931308325
+      hearthmark5x7_82: 6690318524523816339
+      hearthmark5x7_83: 4045313493735689929
+      hearthmark5x7_84: 3406040310833099313
+      hearthmark5x7_85: 6170487584266128968
+      hearthmark5x7_86: 7473552306115178841
+      hearthmark5x7_87: -4855374008442040842
+      hearthmark5x7_88: -8441936154451116095
+      hearthmark5x7_89: 1023177489418537932
+      hearthmark5x7_9: 1934914743169255741
+      hearthmark5x7_90: -1328016691549022346
+      hearthmark5x7_91: 9039321798236527898
+      hearthmark5x7_92: -1281963903955957020
+      hearthmark5x7_93: -3634657129989530722
+      hearthmark5x7_94: -1698730244428897885
+      hearthmark5x7_95: -2305520042117680351
+      hearthmark5x7_96: 5027865188577861807
+      hearthmark5x7_97: -4500180612678426675
+      hearthmark5x7_98: -5093842320326839293
+      hearthmark5x7_99: -3912454797988886327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
