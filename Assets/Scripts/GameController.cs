@@ -6,11 +6,17 @@ public class GameController : MonoBehaviour
     [SerializeField] int _health;
     [SerializeField] int _hygiene;
 
-    
+    int _maxHunger;
+    int _maxHealth;
+    int _maxHygiene;
 
     void Start()
     {
         InvokeRepeating(nameof(DecrementStats), 1, 1);
+        _maxHunger = _hunger;
+        _maxHealth = _health;
+        _maxHygiene = _hygiene;
+
     }
 
     void DecrementStats()
@@ -19,20 +25,19 @@ public class GameController : MonoBehaviour
         _health -= 1;
         _hygiene -= 1;
     }
-    
-    public void IncrementStat(string stat, int amount)
+
+    public void IncrementHunger()
     {
-        switch(stat)
-        {
-            case "hunger":
-                _hunger += amount;
-                break;
-            case "health":
-                _health += amount;
-                break;
-            case "hygiene":
-                _hygiene += amount;
-                break;
-        }
+        _hunger += 1;
+    }
+
+    public void IncrementHealth()
+    {
+        _health += 1;
+    }
+
+    public void IncrementHygiene()
+    {
+        _hygiene += 1;
     }
 }
