@@ -28,16 +28,25 @@ public class GameController : MonoBehaviour
 
     public void IncrementHunger()
     {
-        _hunger += 1;
+        if (_hunger < _maxHunger)
+        {
+            _hunger += 1;
+        }
     }
 
     public void IncrementHealth()
     {
-        _health += 1;
+        if (_health < _maxHealth)
+        {
+            _health += 1;
+        }
     }
 
     public void IncrementHygiene()
     {
-        _hygiene += 1;
+        if (_hygiene < _maxHygiene)
+        {
+            _hygiene += 1;
+        }
     }
 }
